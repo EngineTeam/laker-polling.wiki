@@ -1,46 +1,45 @@
 # Open Clicker
 
-Open Clicker is an open source project dedicated to bringing a free alternative clicker platform for everyone. 
+_Open Clicker is an open source project dedicated to bringing a free alternative clicker platform for everyone._
 
 ### Requirements Document
 
 - [[Current Version|Requirements_Document_3.2.pdf]]
 
-**OPEN CLICKER MINIMUM REQUIREMENTS 2017**
+## **OPEN CLICKER MINIMUM REQUIREMENTS 2017**
 
 
-High Usability:
+# High Usability:
  
-        	The system shall be a web based application.
+The system shall be a web based application.
 
-	The interface shall resize cleanly for common screen sizes.
+The interface shall resize cleanly for common screen sizes.
 
 The interface shall be intuitive.
 
 The interface shall be readable.
 
-Legality:
+# Legality:
 
 The name for the system must not violate any licensing laws.
 
 The contents of the system must not violate any licensing or privacy laws.
 
+# Login:
 
-
-Login:
-	A hash system shall be used for login security.
+A hash system shall be used for login security.
 
 Users shall log in by a username and a password.
 
-Dashboard:
+# Dashboard:
 
-Student View:
+_Student View:_
 
 	Student shall be able to see an active question and submit an answer to it.
 
 	A student’s answer shall remain anonymous from other students.
 
-Instructor View:
+_Instructor View:_
 
 A student’s answer shall be visible to the Instructor who owns the Course(s). 
 
@@ -57,7 +56,7 @@ Instructors shall be able to end a session.
 
 Instructors shall be able to start a session.
 
-Questions:
+# Questions:
 
 Instructors shall be able to start a question for their course.
 
@@ -69,22 +68,23 @@ Instructors shall be able to remove time to an active question’s timer for the
 
 Students shall be able to answer an active question by pressing a multiple choice answer button on their interface. 
 
-Results:
-	Real-Time Graphs (as people answer the graph populates)
+# Results:
+Real-Time Graphs (as people answer the graph populates)
 
-○ The system shall be able to display real-time histograms which populate in as users answer a question.
+     ○ The system shall be able to display real-time histograms which populate in as users answer a question.
 
-○ Answer statistics shall be displayable using histograms.
+     ○ Answer statistics shall be displayable using histograms.
 	
-	The time remaining for a given question shall be displayed during the course of 
+The time remaining for a given question shall be displayed during the course of 
 the question.
 
-CRUD Courses:
+# CRUD Courses:
 
 	An instructor shall be able to create a course.
 
-Open Enrollment via Link:
-		○ Students will be able to click a link provider by the Instructor to join a course 
-    without the Instructor manually adding Students.
+# Open Enrollment via Link:
+
+Students will be able to click a link provider by the Instructor to join a course 
+without the Instructor manually adding Students.
 
 
