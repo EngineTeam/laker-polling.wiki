@@ -2,5 +2,4 @@
 
 ## PERSONAS
 
-[Carrie TA](Carrie_TA.pdf)
-
+- [[Carrie TA|Carrie_TA.pdf]]
