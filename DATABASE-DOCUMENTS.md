@@ -2,3 +2,4 @@
 
 **DATABASE SCHEMA**
 
+![Database Schema](database/schema.png)
