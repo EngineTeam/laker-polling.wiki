@@ -70,6 +70,7 @@ Instructors shall be able to remove time to an active question’s timer for the
 Students shall be able to answer an active question by pressing a multiple choice answer button on their interface. 
 
 **Results:**
+
 Real-Time Graphs (as people answer the graph populates)
 
 The system shall be able to display real-time histograms which populate in as users answer a question.
