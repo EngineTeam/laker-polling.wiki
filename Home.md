@@ -35,9 +35,9 @@ Users shall log in by a username and a password.
 
 _Student View:_
 
-	Student shall be able to see an active question and submit an answer to it.
+Student shall be able to see an active question and submit an answer to it.
 
-	A student’s answer shall remain anonymous from other students.
+A student’s answer shall remain anonymous from other students.
 
 _Instructor View:_
 
@@ -71,16 +71,16 @@ Students shall be able to answer an active question by pressing a multiple choic
 # Results:
 Real-Time Graphs (as people answer the graph populates)
 
-     ○ The system shall be able to display real-time histograms which populate in as users answer a question.
+The system shall be able to display real-time histograms which populate in as users answer a question.
 
-     ○ Answer statistics shall be displayable using histograms.
+Answer statistics shall be displayable using histograms.
 	
 The time remaining for a given question shall be displayed during the course of 
 the question.
 
 # CRUD Courses:
 
-	An instructor shall be able to create a course.
+An instructor shall be able to create a course.
 
 # Open Enrollment via Link:
 
