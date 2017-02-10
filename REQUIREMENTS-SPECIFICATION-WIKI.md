@@ -2,7 +2,7 @@
 
 _Open Clicker is an open source project dedicated to bringing a free alternative clicker platform for everyone._
 
-### Requirements Document
+### Full and Current Requirements Document
 
 - [[Current Version|Requirements_Document_3.2.pdf]]
 
