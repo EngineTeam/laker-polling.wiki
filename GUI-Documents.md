@@ -1,8 +1,6 @@
 # Documents pertaining to the GUI team
 
-
-<!- ![](Web Wireframes/AL.2.png) ->
-<img src="Web Wireframes/AL.2.png" width="250">
+<img src="Web Wireframes/AL.2.png" width="500">
 
 
 **ANSWER**
