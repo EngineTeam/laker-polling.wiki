@@ -11,10 +11,11 @@ _Open Clicker is an open source project dedicated to bringing a free alternative
 
 ### Full and Current Requirements Document
 
-- Current Version
-	- [[Requirements Document v3.5 | requirements/Requirements_v3.5.pdf]]
-	
+# Current Requirements Document:
+        -[[Requirements Document v3.6 | requirements/Requirementsv3.6.pdf]]
+
 - Older Versions
+	- [[Requirements Document v3.5 | requirements/Requirements_v3.5.pdf]]
 	- [[Requirements Document v3.4 | requirements/Requirements_v3.4.pdf]]
 	- [[Requirements Document v3.2 | requirements/Requirements_v3.2.pdf]]
 
