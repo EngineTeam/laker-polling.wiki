@@ -4,6 +4,9 @@ _Open Clicker is an open source project dedicated to bringing a free alternative
 
 ### Full and Current Requirements Document
 
+- Waffle.io Documentation
+        - [[OpenClikcker Waffle | https://waffle.io/CSC480/open-clicker]]
+
 - Current Version
 	- [[Requirements Document v3.5 | requirements/Requirements_v3.5.pdf]]
 	
