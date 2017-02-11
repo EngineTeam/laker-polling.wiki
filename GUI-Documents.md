@@ -1,10 +1,6 @@
 # Documents pertaining to the GUI team
 
-![Carrie TA](Web_Wireframes/.DS_Store)
-
-Web Wireframes/AL.2.png
-
-![1](Web Wireframes/AL.2.png=250x250)
+![1](Web Wireframes/.DS_Store =250x)
 
 **ANSWER**
 
