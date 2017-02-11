@@ -1,6 +1,6 @@
 # Documents pertaining to the GUI team
 
-![Carrie TA](Web Wireframes/.DS_Store)
+![Carrie TA](Web_Wireframes/.DS_Store)
 
 **ANSWER**
 
