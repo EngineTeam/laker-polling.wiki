@@ -5,8 +5,10 @@ _Open Clicker is an open source project dedicated to bringing a free alternative
 - Waffle.io Documentation
         - [[OpenClikcker Waffle | https://waffle.io/CSC480/open-clicker]]
 
-- Master Gant Chart
-     
+- Master Gantt Chart
+
+
+   [https://drive.google.com/a/oswego.edu/file/d/0BylUE0ti5ppvSzdmRHpmRW54Tnc/view?usp=sharing](Gantt Chart)
 
 ### Full and Current Requirements Document
 
