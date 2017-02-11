@@ -4,7 +4,7 @@
 
 Web Wireframes/AL.2.png
 
-![1](Web Wireframes/AL.2.png)
+![1](Web Wireframes/AL.2.png=250x250)
 
 **ANSWER**
 
