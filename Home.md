@@ -6,7 +6,7 @@ _Open Clicker is an open source project dedicated to bringing a free alternative
         - [[OpenClikcker Waffle | https://waffle.io/CSC480/open-clicker]]
 
 - Master Gant Chart
-        -[[|]]
+     
 
 ### Full and Current Requirements Document
 
