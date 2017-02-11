@@ -1,6 +1,6 @@
 # Documents pertaining to the GUI team
 
-![1](Web Wireframes/.DS_Store =250x)
+![1](Web Wireframes/AL.2.png =250x)
 
 **ANSWER**
 
