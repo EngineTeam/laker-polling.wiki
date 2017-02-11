@@ -1,5 +1,7 @@
 # Documents pertaining to the GUI team
 
+![Carrie TA](Web Wireframes/.DS_Store)
+
 **ANSWER**
 
 [1. Answer](https://drive.google.com/a/oswego.edu/file/d/0B_7xvzQa70QOdnhWY0VPaGpHdFk/view?usp=sharing)
