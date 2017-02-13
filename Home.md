@@ -6,7 +6,7 @@ _Open Clicker is an open source project dedicated to bringing a free alternative
         - [[OpenClicker Waffle | https://waffle.io/CSC480/open-clicker]]
 
 - Requirements Gantt Chart
-        - [[Requirements Gantt Chart | https://drive.google.com/a/oswego.edu/file/d/0BylUE0ti5ppvSzdmRHpmRW54Tnc/view?usp=sharing]]
+        - [[Requirements Gantt Chart | https://github.com/CSC480/open-clicker/wiki/Quality-Assurance-Documents]]
 
 
 ### Full and Current Requirements Document
