@@ -1,6 +1,6 @@
 # Documents pertaining to the GUI team
 ***
-**LOGIN**
+#**LOGIN**
 ***
 ![Logo Login](gui/Log In 1.2.png)
 
@@ -11,7 +11,7 @@
 ![Login Wireframe](gui/Login.png)
 ***
 ***
-**ASK A QUESTION**
+#**ASK A QUESTION**
 ***
 ![Prototype ask question](gui/lakerPoll_prototypeV1_asking.png)
 ***
@@ -20,7 +20,7 @@
 ![Instructor view](gui/instructor copy.png)
 ***
 ***
-**ANSWER A QUESTION**
+#**ANSWER A QUESTION**
 ***
 ![Answer prototype](gui/lakerPoll_prototypeV1_answering.png)
 ***
