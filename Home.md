@@ -49,24 +49,31 @@ _Laker Polling is an open source project dedicated to bringing a free alternativ
 
 **Dashboard:**
 
-_Student View:_
-
-* Student shall be able to see an active question and submit an answer to it.
-
-* A student’s answer shall remain anonymous from other students.
-
-_Instructor View:_
-
-* A student’s answer shall be visible to the Instructor who owns the Course(s). 
-
-* Instructors shall have control over their owned Courses.
-
-* An Instructor shall be able to add a student to one of their courses.
-
-* An Instructor shall be able to remove a student from one of their courses.
-
-* The Instructor shall be able to see what students are logged in to a given 
-Course.
+**Student View:**
+ 
+When a Student signs in, they should see a list of courses for which they are registered. 
+ 
+Students shall be able to view a course in which they are enrolled from the Student dashboard. 
+ 
+Students shall be able to view any active questions within a course which they are  enrolled. 
+ 
+Students shall be able to submit an answer to any active questions for a course in which they are enrolled. 
+ 
+**Instructor View:**
+ 
+Instructors shall be able to add Students to their closed courses. 
+ 
+Instructors shall be able to add course notes to their course(s). 
+ 
+A Student’s answer shall be visible to the Instructor who owns the course(s).  
+ 
+The Instructor shall be able to see what Students are logged in to a given  Course. 
+ 
+The Instructor shall be able to view a list of their Students’ results on a selected quiz. 
+ 
+An Instructor shall be able to see how many questions a student has participated in throughout a course. 
+ 
+ 
 
 * Instructors shall be able to end a session.
 
