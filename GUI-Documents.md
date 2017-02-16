@@ -1,8 +1,5 @@
 # Documents pertaining to the GUI team
 
-<img src="Web Wireframes/AL.2.png" width="500">
-
-
 **ANSWER**
 
 [1. Answer](https://drive.google.com/a/oswego.edu/file/d/0B_7xvzQa70QOdnhWY0VPaGpHdFk/view?usp=sharing)
