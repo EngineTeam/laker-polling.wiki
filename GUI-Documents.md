@@ -4,27 +4,27 @@
 
 ![Logo Login](gui/Log In 1.2.png)
 
-![Login Prototype](lakerPoll_prototypeV1_login.png)
+![Login Prototype](gui/lakerPoll_prototypeV1_login.png)
 
-![Login Wireframe](Login.png)
+![Login Wireframe](gui/Login.png)
 
 
 **ASK A QUESTION**
 
-![Prototype ask question](lakerPoll_prototypeV1_asking.png)
+![Prototype ask question](gui/lakerPoll_prototypeV1_asking.png)
 
-![Create a question screenshot](Screen_Shot_2017-02-07_at_8.18.45_PM.png)
+![Create a question screenshot](gui/Screen_Shot_2017-02-07_at_8.18.45_PM.png)
 
-![Instructor view](instructor copy.png)
+![Instructor view](gui/instructor copy.png)
 
 
 **ANSWER A QUESTION**
 
-![Answer prototype](lakerPoll_prototypeV1_answering.png)
+![Answer prototype](gui/lakerPoll_prototypeV1_answering.png)
 
-![student view](student copy.png)
+![student view](gui/student copy.png)
 
-![polling open student view](student.png)
+![polling open student view](gui/student.png)
 
-![polling open instructor view](instructor.png)
+![polling open instructor view](gui/instructor.png)
 
