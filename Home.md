@@ -3,7 +3,7 @@
 _Laker Polling is an open source project dedicated to bringing a free alternative clicker platform for everyone._
 
 - Waffle.io Documentation
-        - [[OpenClicker Waffle | https://waffle.io/CSC480/open-clicker]]
+        - [[LakerPolling Waffle | https://waffle.io/CSC480/laker-polling]]
 
 - Requirements Gantt Chart
         - [[Requirements Gantt Chart | https://github.com/CSC480/open-clicker/wiki/Quality-Assurance-Documents]]
