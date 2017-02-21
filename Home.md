@@ -58,6 +58,8 @@ Students shall be able to view a course in which they are enrolled from the Stud
 Students shall be able to view any active questions within a course which they are  enrolled. 
  
 Students shall be able to submit an answer to any active questions for a course in which they are enrolled. 
+
+A user shall have access to their previously submitted answers to questions. 
  
 **Instructor View:**
  
