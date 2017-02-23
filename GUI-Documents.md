@@ -1,32 +1,16 @@
 # Documents pertaining to the GUI team
 ***
-#**LOGIN**
+
 ***
 ![Logo Login](gui/Log In 1.2.png)
 
 ***
 
-![Login Prototype](gui/lakerPoll_prototypeV1_login.png)
+![Video 1.](gui/Christopher.mov)
 ***
-![Login Wireframe](gui/Login.png)
+![Video 2.](gui/Instructor_add_students.mov)
 ***
+![Video 3.](gui/Jamie.mov)
 ***
-#**ASK A QUESTION**
-***
-![Prototype ask question](gui/lakerPoll_prototypeV1_asking.png)
-***
-![Create a question screenshot](gui/Screen_Shot_2017-02-07_at_8.18.45_PM.png)
-***
-![Instructor view](gui/instructor copy.png)
-***
-***
-#**ANSWER A QUESTION**
-***
-![Answer prototype](gui/lakerPoll_prototypeV1_answering.png)
-***
-![student view](gui/student copy.png)
-***
-![polling open student view](gui/student.png)
-***
-![polling open instructor view](gui/instructor.png)
+![Video 4.](gui/Student_dash_select_a_course.mov)
 ***
