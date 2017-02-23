@@ -18,8 +18,7 @@ _Laker Polling is an open source project dedicated to bringing a free alternativ
 - Older Versions
 	- [[Requirements Document v3.6 | requirements/Requirements_v3.6.pdf]]
 	- [[Requirements Document v3.5 | requirements/Requirements_v3.5.pdf]]
-	- [[Requirements Document v3.4 | requirements/Requirements_v3.4.pdf]]
-	- [[Requirements Document v3.2 | requirements/Requirements_v3.2.pdf]]
+
 
 
 
