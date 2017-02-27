@@ -6,11 +6,11 @@
 
 ***
 
-![Video 1.](gui/Christopher.mov)
+[Select a Course](https://youtu.be/_O4cWeXreKc)
 ***
-![Video 2.](gui/Instructor_add_students.mov)
+[General Dashboard](https://youtu.be/P4Pbi7hKkHM)
 ***
-![Video 3.](gui/Jamie.mov)
+[Add Students](https://youtu.be/5RivP2D08ms)
 ***
-![Video 4.](gui/Student_dash_select_a_course.mov)
+[General Dashboard 2](https://youtu.be/JIBu-V69klI)
 ***
