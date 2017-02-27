@@ -1,5 +1,10 @@
 # Documents Pertaining to the Usability Group
 
+##USABILITY SPRINT INFORMATION
+
+[Usability Sprint](gui/HCI521_usabilitySprintInfo.pdf)
+
+
 ## PERSONAS
 ![Carrie TA](personas/Carrie-TA.png)
 
