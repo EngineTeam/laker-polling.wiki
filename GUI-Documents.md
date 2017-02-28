@@ -6,7 +6,7 @@
 
 ***
 
-# Please click one of the links below to view a video demonstrating prototypes
+# Please click one of the links below to view a video demonstrating prototypes:
 
 [Select a Course](https://youtu.be/_O4cWeXreKc)
 ***
