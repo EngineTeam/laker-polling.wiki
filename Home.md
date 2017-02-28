@@ -5,8 +5,8 @@ _Laker Polling is an open source project dedicated to bringing a free alternativ
 - Waffle.io Documentation
         - [[LakerPolling Waffle | https://waffle.io/CSC480/laker-polling]]
 
-- Requirements Gantt Chart
-        - [[Requirements Gantt Chart | https://github.com/CSC480/open-clicker/wiki/Quality-Assurance-Documents]]
+- Milestone Gantt Chart
+        [Gantt Chart](qa/Gantt_Chart_Milestone_1.png)
 
 
 ### Full and Current Requirements Document
