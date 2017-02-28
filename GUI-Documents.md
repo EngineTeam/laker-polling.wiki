@@ -6,6 +6,8 @@
 
 ***
 
+# Please click one of the links below to view a video demonstrating prototypes
+
 [Select a Course](https://youtu.be/_O4cWeXreKc)
 ***
 [General Dashboard](https://youtu.be/P4Pbi7hKkHM)
