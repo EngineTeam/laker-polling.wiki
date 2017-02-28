@@ -5,8 +5,9 @@ _Laker Polling is an open source project dedicated to bringing a free alternativ
 - Waffle.io Documentation
         - [[LakerPolling Waffle | https://waffle.io/CSC480/laker-polling]]
 
-- Milestone Gantt Chart
+- Milestone Gantt Chart (Please see QA page for Sprint Information)
         - [Gantt Chart](qa/Gantt_Chart_Milestone_1.png)
+
 
 
 ### Full and Current Requirements Document
