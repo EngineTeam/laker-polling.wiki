@@ -1,6 +1,7 @@
 # Gantt Chart
 
-[Milestone 1 Gantt Chart](qa/Gantt_Chart_Milestone_1.png)
+
+(![](qa/Gantt_Chart_Milestone_1.png)
 
 
 
