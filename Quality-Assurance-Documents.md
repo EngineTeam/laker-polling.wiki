@@ -26,6 +26,7 @@
 
 ### Sprint 4:
 
+* Student question answer ability
 * Instructor shall be able to add/remove students. 
 * Instructor shall be able to view results. 
 
