@@ -1,8 +1,9 @@
 # User API Endpoints document
 ## Endpoints
 
-* [GET] - /api/user
-* [POST] - /api/user/auth
++ [GET] - /api/user
++ [POST] - /api/user/auth
+
 ---
 ### [GET] - /api/user
 Returns user data
