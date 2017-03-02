@@ -2,7 +2,7 @@
 
 * **[[Database Documents]]**
 * **[[Engine Documents]]**
-  * Some Title
+  # Some Title
     * [[User]]
     * [[Course]]
 * **[[GUI Documents]]**
