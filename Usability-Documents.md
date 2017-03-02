@@ -4,6 +4,12 @@
 
 [Usability Sprint](gui/HCI521_usabilitySprintInfo.pdf)
 
+##INFORMED CONSENT AND QUESTIONNAIRE
+
+[Informed Consent](personas/LakerPolling-InformedConsentForm.docx_1.pdf)
+
+[Questionnaire](personas/LakerPolling-IRBQuestionnaire.pdf)
+
 
 ## PERSONAS
 ![Carrie TA](personas/Carrie-TA.png)
