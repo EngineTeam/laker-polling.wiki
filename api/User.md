@@ -47,7 +47,7 @@ and returns a user if all check passed.
 | idToken    | Yes        | null    | The id token to verify and get profile information for. |
 
 #### Request
-http://{dns}/api/user?idToken=lgjglkmsfnjefnjsnfngsrnkjsnviwuhruiwnf92389u492hrih239rh239r
+http://{dns}/api/user?idToken=lgjglkmsfnjefnjsnfngsrnk89uh239rh239r
 
 #### Response
 ```json
