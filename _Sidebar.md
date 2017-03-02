@@ -4,7 +4,7 @@
 * **[[Engine Documents]]**
   * Some Title
     * [[User]]
-    * [[Course]]('./temp/Course.md')
+    * [[Course]]
 * **[[GUI Documents]]**
 * **[[Quality Assurance Documents]]**
 * **[[Usability Documents]]**
