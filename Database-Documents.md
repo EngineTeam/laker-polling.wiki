@@ -2,4 +2,4 @@
 
 **DATABASE SCHEMA**
 
-![Database Schema](database/Database_Attempt_3.pdf)
+[Latest Database Scheme](database/Database_Attempt_3.pdf)
