@@ -10,11 +10,11 @@ b)	Add new course
 
 
 2)	Instructor adds students to course
--1.	By csv
+* 1.	By csv
 a)	Verify user
 b)	Parse csv file
 c)	Add students
--2. Individually 
+* 2. Individually 
 a)	Verify user
 b)	Add student
 
