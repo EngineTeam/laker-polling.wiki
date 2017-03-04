@@ -15,7 +15,7 @@ Returns user data
 | userId  | no       | null    | The user id to return data. |
 
 #### Request
-http://{dns}/api/user?accessToken=dedmfi2exG133xzejjuw82mx
+http://{dns}/api/user/dedmfi2exG133xzejjuw82mx
 #### Response
 ```json
 {
@@ -47,7 +47,7 @@ and returns a user if all check passed.
 | idToken    | Yes        | null    | The id token to verify and get profile information for. |
 
 #### Request
-http://{dns}/api/user?idToken=lgjglkmsfnjefnjsnfngsrnk89uh239rh239r
+http://{dns}/api/user/auth/lgjglkmsfnjefnjsnfngsrnk89uh239rh239r
 
 #### Response
 ```json

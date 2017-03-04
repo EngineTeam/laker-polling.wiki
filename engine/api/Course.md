@@ -2,9 +2,11 @@
 ## Endpoints
 
 + [GET] - /api/course
-+ [GET] - /api/course/create
++ [PUT] - /api/course
++ [DELETE] - /api/course
 + [GET] - /api/course/students
-+ [GET] - /api/course/students/add
++ [PUT] - /api/course/students
++ [DELETE] - /api/course/students
 
 ---
 
