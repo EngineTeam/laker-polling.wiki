@@ -11,11 +11,10 @@ Returns user data
 #### Parameters
 | Parameter | Required? | Default | Description |
 |-----------|-----------|---------|-------------|
-| accessToken    | Yes        | null    | The API key identify the user making the request |
-| userId  | no       | null    | The user id to return data. |
+| access_token    | Yes        | null    | The API key identify the user making the request |
 
 #### Request
-http://{dns}/api/user/dedmfi2exG133xzejjuw82mx
+http://{dns}/api/user?access_token=jfjggjgjgjdds
 #### Response
 ```json
 {
@@ -44,10 +43,10 @@ and returns a user if all check passed.
 #### Parameters
 | Parameter | Required? | Default | Description |
 |-----------|-----------|---------|-------------|
-| idToken    | Yes        | null    | The id token to verify and get profile information for. |
+| id_token    | Yes        | null    | The id token to verify and get profile information for. |
 
 #### Request
-http://{dns}/api/user/auth/lgjglkmsfnjefnjsnfngsrnk89uh239rh239r
+http://{dns}/api/user/auth?id_token=lgjglkmsfnjefnjsnfngsrnk89uh239rh239r
 
 #### Response
 ```json
