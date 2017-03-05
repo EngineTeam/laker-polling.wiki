@@ -10,6 +10,7 @@
 | 202 | accepted | the request has been accepted |
 | 401 | Unauthorized | authToken was rejected |
 
+---
 
 Users of this application have a defined "role".  
 Requests made by users are restricted based on this property.
