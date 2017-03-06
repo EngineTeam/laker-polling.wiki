@@ -14,7 +14,7 @@ Returns course data.
 #### Parameters
 | Parameter | Required? | Default |Role Required| Description |
 |-----------|-----------|---------|-------------|-------------|
-| access_token    | Yes        | null    | * | The access token of the user making the request. The role of the identified user determines which parameters are allowed. | <!--End row-->
+| access_token    | Yes        | null    | * | The access token of the user making the request.| <!--End row-->
 | user_id | no | null | <b>Instructor</b>, <b>Admin</b> | A user id to filter the dataset by.| <!--End row-->
 | course_id | no | null | <b>Instructor</b>, <b>Admin</b> | For role <b>Instructor</b>, only course ids belonging to the instructor are allowed. <br> Filteres the data for a specific course.|<!--End row-->
 | list_students | no | false | <b>Instructor</b>, <b>Admin</b> | Set to true to include the list of students in the course object data.|<!--End row-->
