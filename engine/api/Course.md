@@ -102,7 +102,7 @@ Deletes data for a course.
 |-----------|-----------|---------|-------------|-------------|
 | access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
 |course_id | yes | null | <b>Instructor</b>, <b>Admin</b>| The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
-| user_id | no | null | <b>Instructor</b>, <b>Admin</b>| A *user_id* or comma seperated list of *user_id* to removed from the specified course. |
+| user_id | no | null | <b>Instructor</b>, <b>Admin</b>| A *user_id* or comma seperated list of *user_id* to removed from the specified course. If role found for user is <b>Instructor</b>, role for *user_id(s)* must be <b>Student</b>. |
 
 #### Request
 [DELETE] - http://{dns}/api/course?access_token=jddddd&course_id=1&user_id=2232
