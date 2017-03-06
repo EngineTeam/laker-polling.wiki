@@ -8,7 +8,8 @@
 | 200 | ok | successful request |
 | 201 | created | the request has been fulfilled |
 | 202 | accepted | the request has been accepted |
-| 401 | Unauthorized | authToken was rejected |
+| 401 | Unauthorized | authToken was rejected or lack of permissions due to role. |
+| 505 | Internal server error | An error occurred on the server such as failing to query Db. |
 
 ---
 
