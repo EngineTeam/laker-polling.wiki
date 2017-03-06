@@ -5,6 +5,7 @@
 + [PUT]    - /api/course
 + [POST]   - /api/course
 + [DELETE] - /api/course
+
 ---
 
 ### [GET] - /api/course
