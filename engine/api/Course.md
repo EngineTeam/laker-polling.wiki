@@ -22,6 +22,7 @@ Returns course data.
 #### Request
 [GET] - http://{dns}/api/course?access_token=gjgjgj&instructor_id=111&list_students
 
+#### Response
 ```json
 {
     "status" : "success",
@@ -37,3 +38,26 @@ Returns course data.
 
 ### [PUT] - /api/course
 Creates a course.
+
+#### Parameters
+| Parameter | Required? | Default | Description |
+|-----------|-----------|---------|-------------|
+| access_token | yes | null | The access token of the user making the request. Access to this endpoint only authrorized if role found for user is <b>Admin</b> or <b>Instructor</b>.|
+| name | yes | null | The name of the course to create.|
+| user_id | no | null | *Allowed only if user role is <b>Admin</b>.* The id or comma seperated list of id of instructor(s) for this course.|
+
+#### Request
+[PUT] - http://{dns}/api/course?access_token=jddddd&name=CSC480
+
+#### Response
+```json
+{
+    "status" : "success",
+    "data" : {
+        "accessToken" : "dedmfi2exG133xzejjuw82mx",
+        "courses" : [
+            // fill this out 
+        ]
+    }
+}
+```
