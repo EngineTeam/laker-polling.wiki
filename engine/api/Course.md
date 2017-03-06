@@ -73,7 +73,7 @@ Modifies a course.
 | access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
 | course_id | yes | null |  <b>Instructor</b>, <b>Admin</b>  | The id of the course to modify. |
 | name | no | null | <b>Instructor</b>, <b>Admin</b> |The updated name of the course. |
-| user_id | no | null | <b>Instructor</b>, <b>Admin</b> | A *user_id* or comma seperated list of *user_id* to modify this course with. If role found for user is <b>Instructor</b> role for *user_id(s)* must be <b>Student</b>. Role found for *user_id* cannot be <b>Admin</b>. |
+| user_id | no | null | <b>Instructor</b>, <b>Admin</b> | A *user_id* or comma seperated list of *user_id* to modify this course with. If role found for user is <b>Instructor</b>, role for *user_id(s)* must be <b>Student</b>. Role found for *user_id* cannot be <b>Admin</b>. |
 | file | no | null | <b>Instructor</b>, <b>Admin</b> | A csv file containing user information |
 
 
