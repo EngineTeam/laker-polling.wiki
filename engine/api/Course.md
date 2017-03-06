@@ -14,7 +14,7 @@ Returns course data.
 #### Parameters
 | Parameter | Required? | Default |Role Required| Description |
 |-----------|-----------|---------|-------------|-------------|
-| access_token    | Yes        | null    | * | The access token of the user making the request.| <!--End row-->
+| access_token    | Yes        | null    | * | The access token of the user making the request.s| <!--End row-->
 | user_id | no | null | <b>Instructor</b>, <b>Admin</b> | A user id to filter the dataset by.| <!--End row-->
 | course_id | no | null | <b>Instructor</b>, <b>Admin</b> | For role <b>Instructor</b>, only course ids belonging to the instructor are allowed. <br> Filteres the data for a specific course.|<!--End row-->
 | list_students | no | false | <b>Instructor</b>, <b>Admin</b> | Set to true to include the list of students in the course object data.|<!--End row-->
@@ -44,7 +44,7 @@ Creates a course.
 |-----------|-----------|---------|-------------|-------------|
 | access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
 | name | yes | null | <b>Instructor</b>, <b>Admin</b> | The name of the course to create.|
-| user_id | no | null | <b>Instructor</b>, <b>Admin</b> | The id or comma seperated list of id of instructor(s) for this course.|
+| user_id | no | null | <b>Admin</b> | The id or comma seperated list of id of instructor(s) for this course.|
 
 #### Request
 [PUT] - http://{dns}/api/course?access_token=jddddd&name=CSC480
