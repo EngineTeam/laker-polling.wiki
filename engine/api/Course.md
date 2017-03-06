@@ -61,3 +61,62 @@ Creates a course.
     }
 }
 ```
+
+---
+
+### [POST] - /api/course
+Modifies a course.
+
+#### Parameters
+| Parameter | Required? | Default | Description |
+|-----------|-----------|---------|-------------|
+| access_token | yes | null | The access token of the user making the request. Access to this endpoint only authrorized if role found for user is <b>Admin</b> or <b>Instructor</b>.|
+| course_id | yes | null | The id of the course to modify. |
+| name | no | null | The updated name of the course. |
+| user_id | no | null | A *user_id* or comma seperated list of *user_id* to modify this course with. If role found for user is <b>Instructor</b> role for *user_id* must be <b>Student</b>. Role found for *user_id* cannot be <b>Admin</b>. |
+| file | no | null | A csv file containing user information |
+
+
+#### Request
+[POST] - http://{dns}/api/course?access_token=jddddd&course_id=1&name=CSC495
+
+#### Response
+```json
+{
+    "status" : "success",
+    "data" : {
+        "accessToken" : "dedmfi2exG133xzejjuw82mx",
+        "courses" : [
+            // fill this out 
+        ]
+    }
+}
+```
+---
+
+### [DELETE] - /api/course
+Deletes data for a course.
+
+#### Parameters
+| Parameter | Required? | Default | Description |
+|-----------|-----------|---------|-------------|
+| access_token | yes | null | The access token of the user making the request. Access to this endpoint only authrorized if role found for user is <b>Admin</b> or <b>Instructor</b>.|
+|course_id | yes | null | The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
+| user_id | no | null | A *user_id* or comma seperated list of *user_id* to removed from the specified course. |
+
+#### Request
+[DELETE] - http://{dns}/api/course?access_token=jddddd&course_id=1&user_id=2232
+
+#### Response
+```json
+{
+    "status" : "success",
+    "data" : {
+        "accessToken" : "dedmfi2exG133xzejjuw82mx",
+        "courses" : [
+            // fill this out 
+        ]
+    }
+}
+```
+---
