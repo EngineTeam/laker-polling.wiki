@@ -19,7 +19,7 @@ Returns course data.
 | Parameter | Required? | Default |Role Required| Description |
 |-----------|-----------|---------|-------------|-------------|
 | access_token    | Yes        | null    | * | The access token of the user making the request| <!--End row-->
-| user_id | no | null | <b>Admin, Instructor</b> | If requesting user role is <b>Instructor</b>, user_id role must be <b>Student</b>. A user ID to filter the dataset by.| <!--End row-->
+| user_id | no | null | <b>Admin, Instructor</b> | If requesting user role is <b>Instructor</b>, user_id role must be <b>Student</b>. <br> A user ID to filter the dataset by.| <!--End row-->
 | course_id | no | null | * | Unless User has <b>Admin</b> role, only course IDs belonging to the instructor or the student is in are accessable. <br> Filters the data for a specific course. |<!--End row-->
 
 #### Request
