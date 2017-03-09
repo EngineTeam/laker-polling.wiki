@@ -128,9 +128,8 @@ Adds student(s) to a course.
 | Parameter | Required? | Default |Role Required| Description |
 |-----------|-----------|---------|-------------|-------------|
 | access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-| course_id | yes | null | <b>Instructor</b>, <b>Admin</b> | The ID of the course to add students to. |  
-| user_id | no | null | <b>Instructor</b>, <b>Admin</b> | A *user_id* or comma-separated list of *user_id* to add to the course. |
-| email | no | null | <b>Instructor</b>, <b>Admin</b> | An *email* or comma-separated list of *email* to add to the course. |
+| course_id | yes | null | <b>Instructor</b>, <b>Admin</b> | The ID of the course to add students to. | 
+| email | no | null | <b>Instructor</b>, <b>Admin</b> | An *email* to identify the student by. |
 | file | no | null | <b>Instructor</b>, <b>Admin</b> | A CSV-file containing students' email to add to the course list. |
 
 #### Request
