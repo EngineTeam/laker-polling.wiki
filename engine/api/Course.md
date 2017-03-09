@@ -3,7 +3,6 @@
 
 + [GET]    - /api/course
 + [POST]   - /api/course
-+ [PUT]    - /api/course
 + [DELETE] - /api/course
 + [GET]    - /api/course/student
 + [POST]   - /api/course/student
@@ -66,35 +65,6 @@ Creates a course.
 }
 ```
 
----
-
-### [PUT] - /api/course
-Modifies a course.
-
-#### Parameters
-| Parameter | Required? | Default |Role Required| Description |
-|-----------|-----------|---------|-------------|-------------|
-| access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. |
-| course_id | yes | null |  <b>Instructor</b>, <b>Admin</b>  | The id of the course to modify. |
-| name | no | null | <b>Instructor</b>, <b>Admin</b> |The updated name of the course. |
-| user_id | no | null | <b>Admin</b> | An updated *user_id* of the Instructor of this course. |
-
-
-#### Request
-[PUT] - http://{dns}/api/course?access_token=jddddd&course_id=1&name=CSC495
-
-#### Response
-```json
-{
-    "status" : "success",
-    "data" : {
-        "accessToken" : "dedmfi2exG133xzejjuw82mx",
-        "courses" : [
-            // fill this out 
-        ]
-    }
-}
-```
 ---
 
 ### [DELETE] - /api/course
