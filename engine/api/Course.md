@@ -100,7 +100,7 @@ Returns a list of students in a course
 #### Parameters
 | Parameter | Required? | Default |Role Required| Description |
 |-----------|-----------|---------|-------------|-------------|
-| access_token    | Yes        | null    | * | The access token of the user making the request.s| <!--End row-->
+| access_token    | Yes        | null    | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. If role is <b>Instructor</b>, *course_id* must be specified.| <!--End row-->
 | course_id | no | null | <b>Instructor</b>, <b>Admin</b> | For role <b>Instructor</b>, only course IDs belonging to the instructor are allowed. <br> Filters the data for a specific course.|<!--End row-->
 
 #### Request
