@@ -129,7 +129,7 @@ Adds student(s) to a course.
 |-----------|-----------|---------|-------------|-------------|
 | access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
 | course_id | yes | null | <b>Instructor</b>, <b>Admin</b> | The ID of the course to add students to. | 
-| email | yes | null | <b>Instructor</b>, <b>Admin</b> | An *email* to identify the student by. |
+| email | no | null | <b>Instructor</b>, <b>Admin</b> | An *email* to identify the student by. |
 | file | no | null | <b>Instructor</b>, <b>Admin</b> | A CSV-file containing students' email to add to the course list. |
 
 #### Request
