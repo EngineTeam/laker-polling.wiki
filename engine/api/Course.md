@@ -141,7 +141,7 @@ Adds student(s) to a course.
 | access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
 | course_id | yes | null | <b>Instructor</b>, <b>Admin</b> | The ID of the course to add students to. | 
 | email | no | null | <b>Instructor</b>, <b>Admin</b> | An *email* to identify the student by. |
-| file | no | null | <b>Instructor</b>, <b>Admin</b> | A CSV-file containing students' email to add to the course list. |
+| file | no | null | <b>Instructor</b>, <b>Admin</b> | A CSV-file containing the email addresses of students to add to the course list. The first row in the CSV file must contain a header labeled either "Email" or "Username". If a username column is included in the file then it should contain each student's Laker NetID, which will be used to determine the email address of each student. |
 
 #### Request
 [POST] - http://{dns}/api/course/student?access_token=ins2&course_id=2&email=student@oswego.edu
