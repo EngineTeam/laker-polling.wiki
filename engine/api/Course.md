@@ -18,22 +18,26 @@ Returns course data.
 | Parameter | Required? | Default |Role Required| Description |
 |-----------|-----------|---------|-------------|-------------|
 | access_token    | Yes        | null    | * | The access token of the user making the request| <!--End row-->
-| user_id | no | null | <b>Admin, Instructor</b> | If requesting user role is <b>Instructor</b>, user_id role must be <b>Student</b>. <br> A user ID to filter the dataset by.| <!--End row-->
+| user_id (not implemented) | no | null | <b>Admin, Instructor</b> | If requesting user role is <b>Instructor</b>, user_id role must be <b>Student</b>. <br> A user ID to filter the dataset by.| <!--End row-->
 | course_id | no | null | * | Unless User has <b>Admin</b> role, only course IDs belonging to the instructor or the student is in are accessable. <br> Filters the data for a specific course. |<!--End row-->
 
 #### Request
-[GET] - http://{dns}/api/course?access_token=gjgjgj
+[GET] - http://{dns}/api/course?access_token=ins1
 
 #### Response
 ```json
 {
-    "status" : "success",
-    "data" : {
-        "accessToken" : "dedmfi2exG133xzejjuw82mx",
-        "courses" : [
-            // fill this out 
-        ]
-    }
+  "status": "success",
+  "data": {
+    "token": "ins1",
+    "courses": [
+      {
+        "name": "CSC 480",
+        "crn": "11111",
+        "students": 2
+      }
+    ]
+  }
 }
 ```
 ---
@@ -55,13 +59,14 @@ Creates a course.
 #### Response
 ```json
 {
-    "status" : "success",
-    "data" : {
-        "accessToken" : "dedmfi2exG133xzejjuw82mx",
-        "courses" : [
-            // fill this out 
-        ]
+  "status": "success",
+  "data": {
+    "course": {
+      "name": "CSC480",
+      "crn": "1337",
+      "students": 0
     }
+  }
 }
 ```
 
@@ -78,18 +83,15 @@ Deletes data for a course.
 
 
 #### Request
-[DELETE] - http://{dns}/api/course?access_token=jddddd&course_id=1
+[DELETE] - http://{dns}/api/course?access_token=ins1&course_id=1
 
 #### Response
 ```json
 {
-    "status" : "success",
-    "data" : {
-        "accessToken" : "dedmfi2exG133xzejjuw82mx",
-        "courses" : [
-            // fill this out 
-        ]
-    }
+  "status": "success",
+  "data": {
+    "accessToken": "ins1"
+  }
 }
 ```
 ---
@@ -104,19 +106,28 @@ Returns a list of students in a course
 | course_id | no | null | <b>Instructor</b>, <b>Admin</b> | For role <b>Instructor</b>, only course IDs belonging to the instructor are allowed. <br> Filters the data for a specific course.|<!--End row-->
 
 #### Request
-[GET] - http://{dns}/api/course/student?access_token=gjgjgj&course_id=42
+[GET] - http://{dns}/api/course/student?access_token=ins2&course_id=2
 
 #### Response
 ```json
 {
-    "status" : "success",
-    "data" : {
-        "accessToken" : "dedmfi2exG133xzejjuw82mx",
-        "course_id" : 42,
-        "students" : [
-            // fill this out 
-        ]
-    }
+  "status": "success",
+  "data": {
+    "accessToken": "ins2",
+    "course_id": 2,
+    "students": [
+      {
+        "first": "Zack",
+        "last": "Brown",
+        "email": "zb@gmail.com"
+      },
+      {
+        "first": "Stephen",
+        "last": "Forgot",
+        "email": "steph@gmail.com"
+      }
+    ]
+  }
 }
 ```
 ---
@@ -133,19 +144,23 @@ Adds student(s) to a course.
 | file | no | null | <b>Instructor</b>, <b>Admin</b> | A CSV-file containing students' email to add to the course list. |
 
 #### Request
-[POST] - http://{dns}/api/course/student?access_token=jddddd&course_id=42
+[POST] - http://{dns}/api/course/student?access_token=ins2&course_id=2&email=student@oswego.edu
 
 #### Response
 ```json
 {
-    "status" : "success",
-    "data" : {
-        "accessToken" : "dedmfi2exG133xzejjuw82mx",
-        "course_id" : 42,
-        "students" : [
-            // fill this out 
-        ]
-    }
+  "status": "success",
+  "data": {
+    "accessToken": "ins2",
+    "course_id": 2,
+    "students": [
+      {
+        "first": null,
+        "last": null,
+        "email": "student@oswego.edu"
+      }
+    ]
+  }
 }
 ```
 ---
@@ -162,18 +177,15 @@ Deletes students from a course.
 
 
 #### Request
-[DELETE] - http://{dns}/api/course?access_token=jddddd&course_id=1&user_id=101
+[DELETE] - http://{dns}/api/course?access_token=ins1&course_id=1&user_id=101
 
 #### Response
 ```json
 {
-    "status" : "success",
-    "data" : {
-        "accessToken" : "dedmfi2exG133xzejjuw82mx",
-        "students" : [
-            // fill this out 
-        ]
-    }
+  "status": "success",
+  "data": {
+    "accessToken": "ins1"
+  }
 }
 ```
 ---
