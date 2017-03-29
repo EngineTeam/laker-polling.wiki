@@ -3,6 +3,7 @@
 * **[[Database Documents]]**
 * **[[Engine Documents]]**
   * [[Back end API]]
+    * [[Auth]]
     * [[User]]
     * [[Course]]
     <!--* [[Course 1]]-->
