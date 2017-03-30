@@ -38,10 +38,10 @@ Returns course data.
 {
   "status": "success",
   "data": {
-    "id": "1",
     "token": "ins1",
     "courses": [
       {
+        "id": "1",
         "name": "CSC 480",
         "crn": "11111",
         "students": 2
