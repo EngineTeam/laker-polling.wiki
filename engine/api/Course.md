@@ -1,14 +1,23 @@
 # Course API Endpoints document
 ## Endpoints
 
+##### Course
 + [GET]    - /api/course
 + [POST]   - /api/course
 + [DELETE] - /api/course
+
+
+##### Course - Students
 + [GET]    - /api/course/student
 + [POST]   - /api/course/student
 + [DELETE] - /api/course/student
 
+##### Course - Attendance
++ [GET] - /api/course/attendance
++ [POST] - /api/course/attendance
+---
 
+## Course
 ---
 
 ### [GET] - /api/course
@@ -132,6 +141,9 @@ Returns a list of students in a course
 ```
 ---
 
+## Course - Student
+---
+
 ### [POST] - /api/course/student
 Adds student(s) to a course.
 
@@ -190,7 +202,53 @@ Deletes students from a course.
 ```
 ---
 
+## Course - Attendance
+---
 
+### [GET] - /api/course/attendance
+Retrieves attendance information for courses.
 
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. |
+| course_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the course to request information for. If role of requesting user is <b>Instructor</b>, course_id must be one of their courses.
+| student_id | null | <b>Instructor</b>, <b>Admin</b> | The id a student to get data for.
+| date | null | <b>Instructor</b>, <b>Admin</b> | The date to filter data by. The accepted format accepted is <i>mm/dd/yy</i>. | 
+| start_date | null | <b>Instructor</b>, <b>Admin</b> | The start date to gather attendance data from.|
+| end_date | null | <b>Instructor</b>, <b>Admin</b> | The end date to gather attendance data until.|
 
+### Requests
+|access_token| course_id | student_id | date | start_date | end_date | result |
+|------------|-----------|------------|------|------------|----------|--------|
+|<b>✓</b>    | ✓ | <b>x</b> | <b>✓</b> | <b>x</b> | <b>x</b> | A collection of attendance for the specified course on the given date.|
+|<b>✓</b>| <b>✓</b> | <b>✓</b> | x | <b>✓</b> | <b>✓</b> | A collection containing attendance information for a given student in the specified course from the specified star date to the end date.|
 
+### Example
+[GET] - http://{dns}/api/course/attendance?access_token=ffff&course_id=122&student_id=11&start_date=1/20/17&end_date=5/20/99
+
+### Response
+```json
+{
+ "status" : "success",
+ "data" : {
+     "access_token" : "ffff",
+     "course_id" : 122,
+     "student_id" : 11,
+     "attendance" : [
+         {
+             "date" : "1/21/17",
+             "attended" : false
+         },
+         {
+             "date" : "1/21/25",
+             "attended" : false
+         },
+         {
+             "date" : "1/25/19",
+             "attended" : true
+         }
+     ]
+ }
+}
+```
