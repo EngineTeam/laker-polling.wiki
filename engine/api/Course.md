@@ -38,6 +38,7 @@ Returns course data.
 {
   "status": "success",
   "data": {
+    "id": "1",
     "token": "ins1",
     "courses": [
       {
@@ -71,6 +72,7 @@ Creates a course.
   "status": "success",
   "data": {
     "course": {
+      "id": "1",
       "name": "CSC480",
       "crn": "1337",
       "students": 0
