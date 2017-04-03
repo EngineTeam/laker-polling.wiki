@@ -179,7 +179,7 @@ Adds student(s) to a course.
 ```
 ---
 
-### [DELETE] - /api/course/students
+### [DELETE] - /api/course/student
 Deletes students from a course.
 
 #### Parameters
