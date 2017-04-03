@@ -42,6 +42,7 @@ Returns course data.
     "token": "ins1",
     "courses": [
       {
+        "id": "1",
         "name": "CSC 480",
         "crn": "11111",
         "students": 2
@@ -72,6 +73,7 @@ Creates a course.
   "status": "success",
   "data": {
     "course": {
+      "id": "1",
       "name": "CSC480",
       "crn": "1337",
       "students": 0
@@ -178,7 +180,7 @@ Adds student(s) to a course.
 ```
 ---
 
-### [DELETE] - /api/course/students
+### [DELETE] - /api/course/student
 Deletes students from a course.
 
 #### Parameters
