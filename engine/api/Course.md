@@ -15,6 +15,7 @@
 ##### Course - Attendance
 + [GET] - /api/course/attendance
 + [POST] - /api/course/attendance
++ [PUT] - /api/course/attendance
 ---
 
 ## Course
@@ -214,14 +215,14 @@ Retrieves attendance information for courses.
 | access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. |
 | course_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the course to request information for. If role of requesting user is <b>Instructor</b>, course_id must be one of their courses.
 | student_id | null | <b>Instructor</b>, <b>Admin</b> | The id a student to get data for.
-| date | null | <b>Instructor</b>, <b>Admin</b> | The date to filter data by. The accepted format accepted is <i>mm/dd/yy</i>. | 
+| date | today's date | <b>Instructor</b>, <b>Admin</b> | The date to filter data by. The accepted format accepted is <i>mm/dd/yy</i>. | 
 | start_date | null | <b>Instructor</b>, <b>Admin</b> | The start date to gather attendance data from.|
 | end_date | null | <b>Instructor</b>, <b>Admin</b> | The end date to gather attendance data until.|
 
 ### Requests
 |access_token| course_id | student_id | date | start_date | end_date | result |
 |------------|-----------|------------|------|------------|----------|--------|
-|<b>✓</b>    | ✓ | <b>x</b> | <b>✓</b> | <b>x</b> | <b>x</b> | A collection of attendance for the specified course on the given date.|
+|<b>✓</b>    | ✓ | <b>x</b> | <b>optional</b> | <b>x</b> | <b>x</b> | A collection of attendance for the specified course on the given date.|
 |<b>✓</b>| <b>✓</b> | <b>✓</b> | x | <b>✓</b> | <b>✓</b> | A collection containing attendance information for a given student in the specified course from the specified star date to the end date.|
 
 ### Example
@@ -250,5 +251,68 @@ Retrieves attendance information for courses.
          }
      ]
  }
+}
+```
+---
+
+### [POST] - /api/course/attendance
+Creates an attendance collection a course.
+
+### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. |
+| course_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the course. Course must be owned by requesting user if user's role is <b>Instructor</b> |
+
+### Requests
+| access_token | course_id | result |
+|--------------|-----------|--------|
+|<b>✓</b> | <b>✓</b> | Creates an attendance collection for the given course using today's date. |
+
+### Example
+[POST] - http://{dns}/api/course/attendance?access_token=fffff&course_id=122
+
+### Response
+```json
+{
+  "status" : "success",
+  "data" : {
+    "access_token" : "eeeeee",
+    "attendance_id" : 1033
+  }
+}
+```
+
+### [PUT] - /api/course/attendance
+Updates a student's attended for a given attendance.
+
+### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b>, <b>Student</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b>, <b>Admin</b>, <b>Student</b> | The id of the course. |
+| date | null | <b>Instructor</b>, <b>Admin</b> | The date to identify the attendance by. |
+| attended | null | <b>Instructor</b>, <b>Admin</b> | The updated boolean value.|
+| student_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the student to update attendance for.|
+
+### Requests
+| access_token | course_id | date | attended | result |
+|--------------|-----------|------|----------|--------|
+| <b>✓</b> | <b>✓</b> | <b>x</b> | <b>x</b> | Request by a student. Sets attended to true for the attendance for the given course using today's date.|
+|<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> | Set the attended value for an attendance in a given course for a student. Course must be belong to user if role is <b>Instructor</b>. |
+
+### Example
+[PUT] - http://{dns}/api/course/attendance?access_token=ffff&course_id=122&date='1/27/2017'&attended=false
+
+### Response
+```json
+{
+  "status" : "success",
+  "data": {
+    "access_token" : "eeeee",
+    "attendance" : {
+      "attended" : false
+    }
+  }
 }
 ```
