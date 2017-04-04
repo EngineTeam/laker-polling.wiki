@@ -15,7 +15,7 @@ Returns the current authenticated user.
 |-----------|-----------|---------|-------------|
 
 
-#### Request
+#### Example
 [GET] - http://{dns}/user/auth
 
 #### Response
@@ -23,7 +23,7 @@ Returns the current authenticated user.
 {
   "status": "success",
   "data" : {
-      "token" : "ffff-fffffff-ffff-ffff",
+      "accessToken" : "ffff-fffffff-ffff-ffff",
       "user" : {
           "id" : 1,
           "first" : "James",
@@ -49,13 +49,21 @@ google api and inform the user.
 |-----------|-----------|---------|-------------|
 |idToken    | yes       | null    | The id token received from google signin. |
 
-#### Request
+#### Requests
+| idToken | result |
+|---------|--------|
+|<b>✓</b>| Verifies the id token. If all checks are passed, a user is retrieved/created and authenticated.|
+
+#### Example
 [POST] - http://{dns}/user/auth
 
 #### Response
 ```json
 {
-  "status": "success"
+  "status": "success",
+  "data" : {
+    "accessToken" : "fffff"
+  }
 }
 ```
 ---
