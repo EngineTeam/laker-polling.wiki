@@ -25,13 +25,21 @@
 Returns course data.
 
 #### Parameters
-| Parameter | Required? | Default |Role Required| Description |
-|-----------|-----------|---------|-------------|-------------|
-| access_token    | Yes        | null    | * | The access token of the user making the request| <!--End row-->
-| user_id (not implemented) | no | null | <b>Admin, Instructor</b> | If requesting user role is <b>Instructor</b>, user_id role must be <b>Student</b>. <br> A user ID to filter the dataset by.| <!--End row-->
-| course_id | no | null | * | Unless User has <b>Admin</b> role, only course IDs belonging to the instructor or the student is in are accessable. <br> Filters the data for a specific course. |<!--End row-->
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token    | null    | <b>Instructor</b>, <b>Admin</b>, <b>Student</b> | The access token of the user making the request| <!--End row-->
+| user_id (not implemented) | null | <b>Admin, Instructor</b> | If requesting user role is <b>Instructor</b>, user_id role must be <b>Student</b>. <br> A user ID to filter the dataset by.| <!--End row-->
+| course_id | null | <b>Instructor</b>, <b>Admin</b>, <b>Student</b>  | Unless User has <b>Admin</b> role, only course IDs belonging to the instructor or the student is in are accessable. <br> Filters the data for a specific course. |<!--End row-->
 
-#### Request
+### Requests
+| access_token | user_id | course_id| result |
+|--------------|---------|----------|--------|
+| <b>✓</b> | <b>x</b> | <b>x</b> | Returns all courses. If role of requesting user is <b>Instructor</b>, returns all courses belonging to the instructor|
+| <b>✓</b> | <b>✓</b> | <b>x</b> | Returns the list of the courses associated with the user.|
+| <b>✓</b> | <b>x</b> | <b>✓</b>  | Returns a list containing the specified course.|
+
+
+#### Example
 [GET] - http://{dns}/api/course?access_token=ins1
 
 #### Response
@@ -39,7 +47,7 @@ Returns course data.
 {
   "status": "success",
   "data": {
-    "token": "ins1",
+    "accessToken": "ins1",
     "courses": [
       {
         "id": "1",
@@ -57,14 +65,21 @@ Returns course data.
 Creates a course.
 
 #### Parameters
-| Parameter | Required? | Default |Role Required| Description |
-|-----------|-----------|---------|-------------|-------------|
-| access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-| crn | yes | null | <b>Instructor</b>, <b>Admin</b> | CRN of course to create 
-| name | yes | null | <b>Instructor</b>, <b>Admin</b> | The name of the course to create.|
-| user_id | no | null | <b>Admin</b> | The ID of the Instructor for this course.|
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
+| crn | null | <b>Instructor</b>, <b>Admin</b> | CRN of course to create 
+| name | null | <b>Instructor</b>, <b>Admin</b> | The name of the course to create.|
+| user_id | null | <b>Admin</b> | The ID of the Instructor for this course.|
 
-#### Request
+
+#### Requests
+| access_token | crn | name | user_id | result |
+|--------------|-----|------|---------|--------|
+|<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>x</b> | Request by an instructor. Creates a course with the given data. Requesting user must be an <b>Instructor</b>. |
+|<b>✓</b>|<b>✓</b>|<b>✓</b>|<b>✓</b>| Request by an admin. An admin creates a course for a given instructor identified by user_id. |
+
+#### Example
 [POST] - http://{dns}/api/course?access_token=jddddd&name=CSC480&crn=1337
 
 #### Response
@@ -72,6 +87,7 @@ Creates a course.
 {
   "status": "success",
   "data": {
+    "accessToken" : "fffff-ff",
     "course": {
       "id": "1",
       "name": "CSC480",
@@ -88,13 +104,17 @@ Creates a course.
 Deletes data for a course.
 
 #### Parameters
-| Parameter | Required? | Default |Role Required| Description |
-|-----------|-----------|---------|-------------|-------------|
-| access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-|course_id | yes | null | <b>Instructor</b>, <b>Admin</b>| The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b>, <b>Admin</b>| The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
 
+#### Requests
+| access_token | course_id | result |
+|--------------|-----------|--------|
+| <b>✓</b> | <b>✓</b> | Deletes the course identified by course_id.|
 
-#### Request
+#### Example
 [DELETE] - http://{dns}/api/course?access_token=ins1&course_id=1
 
 #### Response
@@ -108,16 +128,24 @@ Deletes data for a course.
 ```
 ---
 
+## Course - Student
+---
+
 ### [GET] - /api/course/student
 Returns a list of students in a course
 
 #### Parameters
-| Parameter | Required? | Default |Role Required| Description |
-|-----------|-----------|---------|-------------|-------------|
-| access_token    | Yes        | null    | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. If role is <b>Instructor</b>, *course_id* must be specified.| <!--End row-->
-| course_id | no | null | <b>Instructor</b>, <b>Admin</b> | For role <b>Instructor</b>, only course IDs belonging to the instructor are allowed. <br> Filters the data for a specific course.|<!--End row-->
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token    | null    | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.| <!--End row-->
+| course_id | null | <b>Instructor</b>, <b>Admin</b> | For role <b>Instructor</b>, only course IDs belonging to the instructor are allowed. <br> Filters the data for a specific course.|<!--End row-->
 
-#### Request
+#### Requests
+| access_token | course_id | result |
+|--------------|-----------|--------|
+| <b>✓</b> | <b>✓</b> |  Returns a list containing the student in the specified course. |
+
+#### Example
 [GET] - http://{dns}/api/course/student?access_token=ins2&course_id=2
 
 #### Response
@@ -126,17 +154,25 @@ Returns a list of students in a course
   "status": "success",
   "data": {
     "accessToken": "ins2",
-    "course_id": 2,
+    "courseId": 2,
     "students": [
       {
+        "id" : 1,
         "first": "Zack",
         "last": "Brown",
-        "email": "zb@gmail.com"
+        "name" : "Zack Brown",
+        "email": "zb@gmail.com",
+        "imageUrl": "http:...",
+        "type" : "STUDENT"
       },
       {
+        "id" : 22,
         "first": "Stephen",
         "last": "Forgot",
-        "email": "steph@gmail.com"
+        "name" : "Stephen Forgot",
+        "email": "steph@gmail.com",
+        "imageUrl" : "http://...",
+        "type" : "STUDENT"
       }
     ]
   }
@@ -144,22 +180,25 @@ Returns a list of students in a course
 ```
 ---
 
-## Course - Student
----
-
 ### [POST] - /api/course/student
 Adds student(s) to a course.
 
 #### Parameters
-| Parameter | Required? | Default |Role Required| Description |
-|-----------|-----------|---------|-------------|-------------|
-| access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-| course_id | yes | null | <b>Instructor</b>, <b>Admin</b> | The ID of the course to add students to. | 
-| email | no | null | <b>Instructor</b>, <b>Admin</b> | An *email* to identify the student by. |
-| file | no | null | <b>Instructor</b>, <b>Admin</b> | A CSV-file containing the email addresses of students to add to the course list. The first row in the CSV file must contain a header labeled either "Email" or "Username". If a username column is included in the file then it should contain each student's Laker NetID, which will be used to determine the email address of each student. |
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b>, <b>Admin</b> | The ID of the course to add students to. | 
+| email | null | <b>Instructor</b>, <b>Admin</b> | An *email* to identify the student by. |
+| file | null | <b>Instructor</b>, <b>Admin</b> | A CSV-file containing the email addresses of students to add to the course list. The first row in the CSV file must contain a header labeled either "Email" or "Username". If a username column is included in the file then it should contain each student's Laker NetID, which will be used to determine the email address of each student. |
 
-#### Request
-[POST] - http://{dns}/api/course/student?access_token=ins2&course_id=2&email=student@oswego.edu
+#### Requests
+| access_token | course_id | email | file | result |
+|--------------|-----------|-------|------|--------|
+| <b>✓</b> | <b>✓</b> | <b>✓</b> | <b>x</b> | Adds a student identified by their email to a course. If a student account with such an email does not exist, one is created. |
+| <b>✓</b> | <b>✓</b> | <b>x</b> | <b>✓</b> | Adds all students found in file to the specified course. |
+
+#### Example
+[POST] - http://{dns}/api/course/student?access_token=ins2&course_id=3&email=student@oswego.edu
 
 #### Response
 ```json
@@ -167,12 +206,16 @@ Adds student(s) to a course.
   "status": "success",
   "data": {
     "accessToken": "ins2",
-    "course_id": 2,
+    "course_id": 3,
     "students": [
       {
-        "first": null,
-        "last": null,
-        "email": "student@oswego.edu"
+        "id" : 44,
+        "first" : null,
+        "last" : null,
+        "name" : null,
+        "email" : "student@oswego.edu",
+        "imageUrl" : null,
+        "type" : "STUDENT"
       }
     ]
   }
@@ -184,14 +227,19 @@ Adds student(s) to a course.
 Deletes students from a course.
 
 #### Parameters
-| Parameter | Required? | Default |Role Required| Description |
-|-----------|-----------|---------|-------------|-------------|
-| access_token | yes | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-|course_id | yes | null | <b>Instructor</b>, <b>Admin</b>| The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
-| user_id | yes | null | <b>Instructor</b>, <b>Admin</b> |  A *user_id* or comma-separated list of *user_id* to remove from the course. |
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
+|course_id | null | <b>Instructor</b>, <b>Admin</b>| The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
+| user_id | null | <b>Instructor</b>, <b>Admin</b> |  A *user_id* or comma-separated list of *user_id* to remove from the course. |
 
 
-#### Request
+#### Requests
+| access_token | course_id | user_id | result |
+|--------------|-----------|---------|--------|
+| <b>✓</b> | <b>✓</b> | <b>✓</b> | Deletes the given student from the specified course. |
+
+#### Example
 [DELETE] - http://{dns}/api/course?access_token=ins1&course_id=1&user_id=101
 
 #### Response
@@ -221,16 +269,16 @@ Retrieves attendance information for courses.
 | start_date | null | <b>Instructor</b>, <b>Admin</b> | The start date to gather attendance data from.|
 | end_date | null | <b>Instructor</b>, <b>Admin</b> | The end date to gather attendance data until.|
 
-### Requests
+#### Requests
 |access_token| course_id | student_id | date | start_date | end_date | result |
 |------------|-----------|------------|------|------------|----------|--------|
 |<b>✓</b>    | ✓ | <b>x</b> | <b>optional</b> | <b>x</b> | <b>x</b> | A collection of attendance for the specified course on the given date.|
 |<b>✓</b>| <b>✓</b> | <b>✓</b> | x | <b>✓</b> | <b>✓</b> | A collection containing attendance information for a given student in the specified course from the specified star date to the end date.|
 
-### Example
+#### Example
 [GET] - http://{dns}/api/course/attendance?access_token=ffff&course_id=122&student_id=11&start_date=1/20/17&end_date=5/20/99
 
-### Response
+#### Response
 ```json
 {
  "status" : "success",
@@ -260,21 +308,21 @@ Retrieves attendance information for courses.
 ### [POST] - /api/course/attendance
 Creates an attendance collection a course.
 
-### Parameters
+#### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
 | access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. |
 | course_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the course. Course must be owned by requesting user if user's role is <b>Instructor</b> |
 
-### Requests
+#### Requests
 | access_token | course_id | result |
 |--------------|-----------|--------|
 |<b>✓</b> | <b>✓</b> | Creates an attendance collection for the given course using today's date. |
 
-### Example
+#### Example
 [POST] - http://{dns}/api/course/attendance?access_token=fffff&course_id=122
 
-### Response
+#### Response
 ```json
 {
   "status" : "success",
@@ -288,7 +336,7 @@ Creates an attendance collection a course.
 ### [PUT] - /api/course/attendance
 Updates a student's attended for a given attendance.
 
-### Parameters
+#### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
 | access_token | null | <b>Instructor</b>, <b>Admin</b>, <b>Student</b> | The access token of the user making the request.|
@@ -297,16 +345,16 @@ Updates a student's attended for a given attendance.
 | attended | null | <b>Instructor</b>, <b>Admin</b> | The updated boolean value.|
 | student_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the student to update attendance for.|
 
-### Requests
+#### Requests
 | access_token | course_id | date | attended | result |
 |--------------|-----------|------|----------|--------|
 | <b>✓</b> | <b>✓</b> | <b>x</b> | <b>x</b> | Request by a student. Sets attended to true for the attendance for the given course using today's date.|
 |<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> | Set the attended value for an attendance in a given course for a student. Course must be belong to user if role is <b>Instructor</b>. |
 
-### Example
+#### Example
 [PUT] - http://{dns}/api/course/attendance?access_token=ffff&course_id=122&date='1/27/2017'&attended=false
 
-### Response
+#### Response
 ```json
 {
   "status" : "success",
