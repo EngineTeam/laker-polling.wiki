@@ -98,6 +98,34 @@ Changes the active status of the question.
 ## Answer
 ---
 
+### [GET] - /api/question/answer
+Gets the number of responses for each option of the question
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
+| question_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the question.|
+
+#### Requests
+| access_token | question_id |
+|--------------|-----|
+|<b>✓</b> | <b>✓</b> |
+
+#### Example
+[GET] - http://{dns}/api/question/answer?access_token=aa&question_id=1
+
+#### Response
+```json
+{
+  "status": "success",
+  "access_token": "aa",
+  "id": 1,
+  "answers": [5,2,3,1]
+}
+```
+---
+
 ### [PUT] - /api/question/answer
 
 #### Parameters
@@ -122,4 +150,3 @@ Changes the active status of the question.
   "access_token": "aa"
 }
 ```
----
