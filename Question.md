@@ -93,7 +93,7 @@ Changes the active status of the question.
 ```json
 {
   "status": "success",
-  "id": 1
+  "access_token": aa
 }
 ```
 ---
