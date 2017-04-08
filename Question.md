@@ -3,6 +3,7 @@
 
 ##### Question
 + [GET]   - /api/question
++ [GET]   - /api/question/active
 + [POST]    - /api/question
 + [PUT]   - /api/question
 
@@ -30,13 +31,40 @@ Gets a list of all of the question IDs for the course.
 |<b>✓</b> | <b>✓</b> |
 
 #### Example
-[GET] - http://{dns}/api/question/?access_token=inst-1&course_id=1
+[GET] - http://{dns}/api/question?access_token=inst-1&course_id=1
 
 #### Response
 ```json
 {
   "status": "success",
   "id": [1,2,3,4]
+}
+```
+---
+
+### [GET] - /api/question/active
+Gets the id of the active question of the course
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the course.|
+
+#### Requests
+| access_token | course_id | 
+|--------------|-----|
+|<b>✓</b> | <b>✓</b> |
+
+#### Example
+[GET] - http://{dns}/api/question/active?access_token=inst-1&course_id=1
+
+#### Response
+```json
+{
+  "status": "success",
+  "accessToken": "inst-1",
+  "id": 1
 }
 ```
 ---
