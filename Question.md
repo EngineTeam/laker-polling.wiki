@@ -29,7 +29,7 @@ Creates a question
 #### Requests
 | access_token | course_id | question | answers | date |
 |--------------|-----|------|---------|--------|
-|<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> | 
+|<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> | 
 
 #### Example
 [POST] - http://{dns}/api/question/create?access_token=inst-1&course_id=1&question=question1&answers=true,false,false,false&date=04/08/2017
