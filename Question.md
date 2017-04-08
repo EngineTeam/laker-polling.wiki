@@ -2,19 +2,20 @@
 ## Endpoints
 
 ##### Question
-+ [POST]    - /api/question/create
-+ [PUT]   - /api/question/change
++ [GET]   - /api
++ [POST]    - /api/question
++ [PUT]   - /api/question
 
 ##### Answer
-+ [GET]    - /api/answer
-+ [PUT]   - /api/answer
++ [GET]    - /api/question/answer
++ [PUT]   - /api/question/answer
 
 ---
 
 ## Question
 ---
 
-### [POST] - /api/question/create
+### [POST] - /api/question
 Creates a question
 
 #### Parameters
@@ -28,10 +29,10 @@ Creates a question
 #### Requests
 | access_token | course_id | question | answers |
 |--------------|-----|------|---------|
-|<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> |
+|<b>✓</b> | <b>✓</b> | <b>optional</b> | <b>✓</b> |
 
 #### Example
-[POST] - http://{dns}/api/question/create?access_token=inst-1&course_id=1&question=question1&answers=true,false,false,false
+[POST] - http://{dns}/api/question/?access_token=inst-1&course_id=1&answers=true,false,false,false
 
 #### Response
 ```json
@@ -42,7 +43,7 @@ Creates a question
 ```
 ---
 
-### [PUT] - /api/question/change
+### [PUT] - /api/question
 Changes the active status of the question.
 
 #### Parameters
@@ -58,7 +59,7 @@ Changes the active status of the question.
 |<b>✓</b> | <b>✓</b> | <b>✓</b> |
 
 #### Example
-[PUT] - http://{dns}/api/question/change?access_token=inst-1&question_id=1&flip=true
+[PUT] - http://{dns}/api/question?access_token=inst-1&question_id=1&flip=true
 
 #### Response
 ```json
@@ -69,4 +70,31 @@ Changes the active status of the question.
 
 ---
 ## Answer
+---
+
+### [PUT] - /api/question/answer
+
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
+| question_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the question.|
+| answer | null | <b>Instructor</b>, <b>Admin</b> | A comma-separated list of Boolean values representing the options chosen.|
+
+#### Requests
+| access_token | question_id | answer |
+|--------------|-----|------|---------|
+|<b>✓</b> | <b>✓</b> | <b>✓</b> |
+
+#### Example
+[POST] - http://{dns}/api/question/answer?access_token=aa&question_id=1&answer=true,false,false,false
+
+#### Response
+```json
+{
+  "status": "success",
+  "id": 1
+}
+```
 ---
