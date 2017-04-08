@@ -74,7 +74,6 @@ Changes the active status of the question.
 
 ### [PUT] - /api/question/answer
 
-
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
@@ -84,7 +83,7 @@ Changes the active status of the question.
 
 #### Requests
 | access_token | question_id | answer |
-|--------------|-----|------|---------|
+|--------------|-----|------|
 |<b>✓</b> | <b>✓</b> | <b>✓</b> |
 
 #### Example
