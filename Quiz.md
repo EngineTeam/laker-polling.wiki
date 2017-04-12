@@ -168,7 +168,7 @@ Adds a question to a quiz
 | <b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> |
 
 #### Example
-[POST] - http://{dns}/api/quiz/question?access_token=inst-1&quiz_id=1&text=What+is+your+favorite+color?&choices=Red,Blue,Green,Orange&answers=True,False,False,False
+[POST] - http://{dns}/api/quiz/question?access_token=inst-1&quiz_id=1&text=What+is+your+favorite+color%3F&choices=Red,Blue,Green,Orange&answers=True,False,False,False
 
 #### Response
 ```json
