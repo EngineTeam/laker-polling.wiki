@@ -24,7 +24,7 @@ Returns quiz data
 |-----------|---------|-------------|-------------|
 | access_token | null | <b>Student, Instructor</b> | The access token of the user making the request.|
 | course_id | null | <b>Student, Instructor</b> | The course id to search for quizzes by.|
-| quiz_id | null | <b>Student, Instructor</b>, <b>Admin</b> | The id of the course.|
+| quiz_id | null | <b>Student, Instructor</b> | The id of the course.|
 
 #### Requests
 | access_token | course_id | quiz_id | result | 
