@@ -114,7 +114,6 @@ Deletes a quiz
   "status": "success"
 }
 ```
----
 
 ---
 ## Question
