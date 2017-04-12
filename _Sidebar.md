@@ -7,6 +7,7 @@
     * [[User]]
     * [[Course]]
     * [[Question]]
+    * [[Quiz]]
     <!--* [[Course 1]]-->
     <!--* [[engine-api]]-->
 * **[[GUI Documents]]**
