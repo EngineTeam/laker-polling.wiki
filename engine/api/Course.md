@@ -27,9 +27,9 @@ Returns course data.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token    | null    | <b>Instructor</b>, <b>Admin</b>, <b>Student</b> | The access token of the user making the request| <!--End row-->
-| user_id (not implemented) | null | <b>Admin, Instructor</b> | If requesting user role is <b>Instructor</b>, user_id role must be <b>Student</b>. <br> A user ID to filter the dataset by.| <!--End row-->
-| course_id | null | <b>Instructor</b>, <b>Admin</b>, <b>Student</b>  | Unless User has <b>Admin</b> role, only course IDs belonging to the instructor or the student is in are accessable. <br> Filters the data for a specific course. |<!--End row-->
+| access_token    | null    | <b>Instructor</b>, <b>Student</b> | The access token of the user making the request| <!--End row-->
+| user_id (not implemented) | null | <b>Instructor</b> | If requesting user role is <b>Instructor</b>, user_id role must be <b>Student</b>. <br> A user ID to filter the dataset by.| <!--End row-->
+| course_id | null | <b>Instructor</b>, <b>Student</b>  | Only course IDs belonging to the instructor or the student is in are accessable. <br> Filters the data for a specific course. |<!--End row-->
 
 ### Requests
 | access_token | user_id | course_id| result |
@@ -67,17 +67,14 @@ Creates a course.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-| crn | null | <b>Instructor</b>, <b>Admin</b> | CRN of course to create 
-| name | null | <b>Instructor</b>, <b>Admin</b> | The name of the course to create.|
-| user_id | null | <b>Admin</b> | The ID of the Instructor for this course.|
-
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| crn | null | <b>Instructor</b> | CRN of course to create 
+| name | null | <b>Instructor</b> | The name of the course to create.|
 
 #### Requests
 | access_token | crn | name | user_id | result |
 |--------------|-----|------|---------|--------|
 |<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>x</b> | Request by an instructor. Creates a course with the given data. Requesting user must be an <b>Instructor</b>. |
-|<b>✓</b>|<b>✓</b>|<b>✓</b>|<b>✓</b>| Request by an admin. An admin creates a course for a given instructor identified by user_id. |
 
 #### Example
 [POST] - http://{dns}/api/course?access_token=jddddd&name=CSC480&crn=1337
@@ -106,8 +103,8 @@ Deletes data for a course.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-| course_id | null | <b>Instructor</b>, <b>Admin</b>| The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b>| The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
 
 #### Requests
 | access_token | course_id | result |
@@ -137,8 +134,8 @@ Returns a list of students in a course
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token    | null    | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.| <!--End row-->
-| course_id | null | <b>Instructor</b>, <b>Admin</b> | For role <b>Instructor</b>, only course IDs belonging to the instructor are allowed. <br> Filters the data for a specific course.|<!--End row-->
+| access_token    | null    | <b>Instructor</b> | The access token of the user making the request.| <!--End row-->
+| course_id | null | <b>Instructor</b> | For role <b>Instructor</b>, only course IDs belonging to the instructor are allowed. <br> Filters the data for a specific course.|<!--End row-->
 
 #### Requests
 | access_token | course_id | result |
@@ -186,10 +183,10 @@ Adds student(s) to a course.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-| course_id | null | <b>Instructor</b>, <b>Admin</b> | The ID of the course to add students to. | 
-| email | null | <b>Instructor</b>, <b>Admin</b> | An *email* to identify the student by. |
-| file | null | <b>Instructor</b>, <b>Admin</b> | A CSV-file containing a list of students to add to the course. Accepts the default MyOswego and the default Blackboard course list CSV format.  |
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b> | The ID of the course to add students to. | 
+| email | null | <b>Instructor</b> | An *email* to identify the student by. |
+| file | null | <b>Instructor</b> | A CSV-file containing a list of students to add to the course. Accepts the default MyOswego and the default Blackboard course list CSV format.  |
 
 #### Requests
 | access_token | course_id | email | file | result |
@@ -229,9 +226,9 @@ Deletes students from a course.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-|course_id | null | <b>Instructor</b>, <b>Admin</b>| The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
-| user_id | null | <b>Instructor</b>, <b>Admin</b> |  A *user_id* or comma-separated list of *user_id* to remove from the course. |
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+|course_id | null | <b>Instructor</b> | The course_id to perform this operation on. If role found for user is <b>Instructor</b>, user must be an instructor for the given course. |
+| user_id | null | <b>Instructor</b> |  A *user_id* or comma-separated list of *user_id* to remove from the course. |
 
 
 #### Requests
@@ -262,18 +259,20 @@ Retrieves attendance information for courses.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. |
-| course_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the course to request information for. If role of requesting user is <b>Instructor</b>, course_id must be one of their courses.
-| student_id | null | <b>Instructor</b>, <b>Admin</b> | The id a student to get data for.
-| date | today's date | <b>Instructor</b>, <b>Admin</b> | The date to filter data by. The accepted format accepted is <i>mm/dd/yy</i>. | 
-| start_date | null | <b>Instructor</b>, <b>Admin</b> | The start date to gather attendance data from.|
-| end_date | null | <b>Instructor</b>, <b>Admin</b> | The end date to gather attendance data until.|
+| access_token | null | <b>Instructor</b>| The access token of the user making the request. |
+| course_id | null | <b>Instructor</b> | The id of the course to request information for. If role of requesting user is <b>Instructor</b>, course_id must be one of their courses.
+| student_id | null | <b>Instructor</b> | The id a student to get data for.
+| date | today's date | <b>Instructor</b> | The date to filter data by. The accepted format accepted is <i>mm/dd/yy</i>. | 
+| start_date | null | <b>Instructor</b>| The start date to gather attendance data from.|
+| end_date | null | <b>Instructor</b> | The end date to gather attendance data until.|
 
 #### Requests
 |access_token| course_id | student_id | date | start_date | end_date | result |
 |------------|-----------|------------|------|------------|----------|--------|
-|<b>✓</b>    | ✓ | <b>x</b> | <b>optional</b> | <b>x</b> | <b>x</b> | A collection of attendance for the specified course on the given date.|
-|<b>✓</b>| <b>✓</b> | <b>✓</b> | x | <b>✓</b> | <b>✓</b> | A collection containing attendance information for a given student in the specified course from the specified star date to the end date.|
+|<b>✓</b>| <b>✓</b> | <b>✓</b> | <b>✓</b> | <b>x</b> | <b>x</b> | Course attendance for one student on the given date.|
+|<b>✓</b>| <b>✓</b> | <b>✓</b> | <b>x</b> | <b>✓</b> | <b>✓</b> | Course attendance for one student in the given date range.|
+| <b>✓</b> | <b>✓</b> | <b>x</b> | <b>✓</b> | <b>x</b> | <b>x</b> | Course attendance for all students on the given date.|
+|<b>✓</b>| <b>✓</b> | <b>x</b> | <b>x</b> | <b>✓</b> | <b>✓</b> | Course attendance for all students in the given date range.|
 
 #### Example
 [GET] - http://{dns}/api/course/attendance?access_token=ffff&course_id=122&student_id=11&start_date=1/20/17&end_date=5/20/99
@@ -311,8 +310,8 @@ Creates an attendance collection a course.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request. |
-| course_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the course. Course must be owned by requesting user if user's role is <b>Instructor</b> |
+| access_token | null | <b>Instructor</b>| The access token of the user making the request. |
+| course_id | null | <b>Instructor</b> | The id of the course. Course must be owned by requesting user if user's role is <b>Instructor</b> |
 
 #### Requests
 | access_token | course_id | result |
@@ -339,11 +338,11 @@ Updates a student's attended for a given attendance.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b>, <b>Admin</b>, <b>Student</b> | The access token of the user making the request.|
-| course_id | null | <b>Instructor</b>, <b>Admin</b>, <b>Student</b> | The id of the course. |
-| date | null | <b>Instructor</b>, <b>Admin</b> | The date to identify the attendance by. |
-| attended | null | <b>Instructor</b>, <b>Admin</b> | The updated boolean value.|
-| student_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the student to update attendance for.|
+| access_token | null | <b>Instructor</b>,<b>Student</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b>, <b>Student</b> | The id of the course. |
+| date | null | <b>Instructor</b>| The date to identify the attendance by. |
+| attended | null | <b>Instructor</b> | The updated boolean value.|
+| student_id | null | <b>Instructor</b> | The id of the student to update attendance for.|
 
 #### Requests
 | access_token | course_id | date | attended | result |
