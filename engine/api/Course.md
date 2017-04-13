@@ -338,7 +338,7 @@ Updates a student's attended for a given attendance.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b><b>Student</b> | The access token of the user making the request.|
+| access_token | null | <b>Instructor</b>,<b>Student</b> | The access token of the user making the request.|
 | course_id | null | <b>Instructor</b>, <b>Student</b> | The id of the course. |
 | date | null | <b>Instructor</b>| The date to identify the attendance by. |
 | attended | null | <b>Instructor</b> | The updated boolean value.|
