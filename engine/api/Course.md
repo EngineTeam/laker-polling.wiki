@@ -272,8 +272,10 @@ Retrieves attendance information for courses.
 #### Requests
 |access_token| course_id | student_id | date | start_date | end_date | result |
 |------------|-----------|------------|------|------------|----------|--------|
-|<b>✓</b>    | ✓ | <b>x</b> | <b>optional</b> | <b>x</b> | <b>x</b> | A collection of attendance for the specified course on the given date.|
-|<b>✓</b>| <b>✓</b> | <b>✓</b> | x | <b>✓</b> | <b>✓</b> | A collection containing attendance information for a given student in the specified course from the specified star date to the end date.|
+|<b>✓</b>| <b>✓</b> | <b>✓</b> | <b>✓</b> | <b>x</b> | <b>x</b> | A collection of attendance information for a given student in the specified course for the given date.|
+|<b>✓</b>| <b>✓</b> | <b>✓</b> | <b>x</b> | <b>✓</b> | <b>✓</b> | A collection containing attendance information for a given student in the specified course from the given start date to the end date.|
+| <b>✓</b> | <b>✓</b> | <b>x</b> | <b>✓</b> | <b>x</b> | <b>x</b> | A collection of attendance information for the specified course on the given date.|
+|<b>✓</b>| <b>✓</b> | <b>x</b> | <b>x</b> | <b>✓</b> | <b>✓</b> | A collection of attendance information for the specified course from the given start date to the end date.|
 
 #### Example
 [GET] - http://{dns}/api/course/attendance?access_token=ffff&course_id=122&student_id=11&start_date=1/20/17&end_date=5/20/99
