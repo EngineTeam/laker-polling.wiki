@@ -39,13 +39,14 @@ Returns quiz data
 {
   "status": "success",
   "data": {
-    "accessToken": "ins1",
+    "accessToken": "inst-1",
+    "courseId": "1",
     "quizzes": [
       {
         "id": "1",
         "name": "Quiz 1",
-        "startTime": "2016-02-20T03:00:00+05:00",
-        "endTime": "2016-09-20T03:00:00+05:00"
+        "startDate": "2016-02-20T03:00:00+05:00",
+        "endDate": "2016-09-20T03:00:00+05:00"
       }
     ]
   }
