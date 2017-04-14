@@ -22,8 +22,8 @@ Gets a list of all of the question IDs for the course.
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b>, <b>Admin</b> | The access token of the user making the request.|
-| course_id | null | <b>Instructor</b>, <b>Admin</b> | The id of the course.|
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b> | The id of the course.|
 
 #### Requests
 | access_token | course_id | 
