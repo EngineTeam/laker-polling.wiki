@@ -129,12 +129,13 @@ Gets a list of the question IDs that belong to a quiz
 | quiz_id | null | <b>Instructor</b> | The id of the quiz.|
 
 #### Requests
-| access_token | quiz_id |
-|--------------|-----|
-|<b>✓</b> | <b>✓</b> |
+| access_token | quiz_id | question_id | result |
+|--------------|-----|-----|----|
+|<b>✓</b> | <b>✓</b> | <b>x</b> | Returns a list of all of the question ids in the quiz. |
+|<b>✓</b> | <b>x</b> | <b>✓</b> | Returns the question with the given id in the quiz. |
 
-#### Example
-[GET] - http://{dns}/api/quiz/?access_token=inst-1&quiz_id=1
+#### Get Question IDs Example
+[GET] - http://{dns}/api/quiz/question?access_token=inst-1&quiz_id=1
 
 #### Response
 ```json
@@ -144,6 +145,28 @@ Gets a list of the question IDs that belong to a quiz
     "accessToken": "inst-1",
     "id": 1,
     "questionIds": [1,2,3]
+  }
+}
+```
+---
+
+#### Get Question Example
+[GET] - http://{dns}/api/quiz/question?access_token=inst-1&quiz_id=1&question_id=1
+
+#### Response
+```json
+{
+  "status": "success",
+  "data": {
+    "accessToken": "aa",
+    "id": 2,
+    "text": "What is your favorite color?",
+    "choices": [
+      "red",
+      "blue",
+      "green",
+      "yellow"
+    ]
   }
 }
 ```
