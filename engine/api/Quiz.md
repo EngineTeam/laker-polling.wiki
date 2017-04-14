@@ -132,7 +132,7 @@ Gets a list of the question IDs that belong to a quiz
 | access_token | quiz_id | question_id | result |
 |--------------|-----|-----|----|
 |<b>✓</b> | <b>✓</b> | <b>x</b> | Returns a list of all of the question ids in the quiz. |
-|<b>✓</b> | <b>x</b> | <b>✓</b> | Returns the question with the given id in the quiz. |
+|<b>✓</b> | <b>✓</b> | <b>✓</b> | Returns the question with the given id in the quiz. |
 
 #### Get Question IDs Example
 [GET] - http://{dns}/api/quiz/question?access_token=inst-1&quiz_id=1
