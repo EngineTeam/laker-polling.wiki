@@ -159,9 +159,9 @@ Gets the number of responses for each option of the question
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
-| question_id | null | <b>Instructor</b> | The id of the question.|
-| answer | null | <b>Instructor</b> | A comma-separated list of Boolean values representing the options chosen.|
+| access_token | null | <b>Student</b> | The access token of the user making the request.|
+| question_id | null | <b>Student</b> | The id of the question.|
+| answer | null | <b>Student</b> | A comma-separated list of Boolean values representing the options chosen.|
 
 #### Requests
 | access_token | question_id | answer |
@@ -169,7 +169,7 @@ Gets the number of responses for each option of the question
 |<b>✓</b> | <b>✓</b> | <b>✓</b> |
 
 #### Example
-[POST] - http://{dns}/api/question/answer?access_token=aa&question_id=1&answer=true,false,false,false
+[PUT] - http://{dns}/api/question/answer?access_token=aa&question_id=1&answer=true,false,false,false
 
 #### Response
 ```json
