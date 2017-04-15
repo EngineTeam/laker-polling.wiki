@@ -63,30 +63,30 @@ Creates a quiz.
 | access_token | null | <b>Instructor</b> | The access token of the user making the request.|
 | course_id | null | <b>Instructor</b>| The id of the course to add the quiz to.|
 | name | null | <b>Instructor</b> | The name of the quiz.|
-| start_time | null | <b>Instructor</b>| The timestamp indicating when the quiz will open.|
-| end_time | null | <b>Instructor</b>| The timestamp indicating when the quiz will close.|
+| start_timestamp | null | <b>Instructor</b>| A timestamp in UNIX time indicating when the quiz will open.|
+| end_timestamp | null | <b>Instructor</b>| A timestamp in UNIX time indicating when the quiz will close.|
 
 #### Requests
-| access_token | course_id | name | start_time | end_time |
+| access_token | course_id | name | start_timestamp | end_timestamp |
 |--------------|-----|-----|-----|-----|
 |<b>✓</b> | <b>✓</b> | <b>optional</b> | <b>✓</b> | <b>✓</b> |
 
 #### Example
-[POST] - http://{dns}/api/quiz?access_token=inst-1&course_id=1&start_time=2016-02-20T03:00:00+05:00&end_time=2016-09-20T03:00:00+05:00
+[POST] - {dns}/api/quiz?access_token=inst-1&course_id=1&start_timestamp=1514847600&end_timestamp=1515020400
 
 #### Response
 ```json
 {
   "status": "success",
   "data": {
-    "accessToken": "ins1",
-    "quiz":
-      {
-        "id": "1",
-        "name": "Quiz 1",
-        "startTime": "2016-02-20T03:00:00+05:00",
-        "endTime": "2016-09-20T03:00:00+05:00"
-      }
+    "accessToken": "inst-1",
+    "courseId": 1,
+    "students": {
+      "id": 4,
+      "name": null,
+      "startDate": "2018-01-01T23:00:00Z",
+      "endDate": "2018-01-03T23:00:00Z"
+    }
   }
 }
 ```
