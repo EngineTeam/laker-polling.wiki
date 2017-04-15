@@ -9,6 +9,7 @@
 ##### Questions
 + [GET]   - /api/quiz/question
 + [POST]    - /api/quiz/question
++ [PUT]   - /api/quiz/question/answer
 
 ---
 
@@ -204,3 +205,29 @@ Adds a question to a quiz
 }
 ```
 ---
+
+### [PUT] - /api/quiz/question/answer
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Student</b> | The access token of the user making the request.|
+| quiz_id | null | <b>Student</b> | The id of the quiz
+| question_id | null | <b>Student</b> | The id of the question.|
+| answer | null | <b>Student</b> | A comma-separated list of Boolean values representing the options chosen.|
+
+#### Requests
+| access_token | quiz_id | question_id | answer |
+|--------------|-----|------|-----|
+|<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>✓</b> |
+
+#### Example
+[PUT] - http://{dns}/api/quiz/question/answer?access_token=aa&quiz_id=1&question_id=1&answer=true,false,false,false
+
+#### Response
+```json
+{
+  "status": "success",
+  "access_token": "aa"
+}
+```
