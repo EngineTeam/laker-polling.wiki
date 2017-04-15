@@ -72,7 +72,7 @@ Creates a quiz.
 |<b>✓</b> | <b>✓</b> | <b>optional</b> | <b>✓</b> | <b>✓</b> |
 
 #### Example
-[POST] - http://{dns}/api/question/active?access_token=inst-1&course_id=1&start_time=2016-02-20T03:00:00+05:00&end_time=2016-09-20T03:00:00+05:00
+[POST] - http://{dns}/api/quiz?access_token=inst-1&course_id=1&start_time=2016-02-20T03:00:00+05:00&end_time=2016-09-20T03:00:00+05:00
 
 #### Response
 ```json
