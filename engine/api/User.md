@@ -159,14 +159,8 @@ Updates role data for a user.
   "success" : true,
   "data" : {
       "accessToken" : "dddd",
-      "user" : {
-          "id" : 1,
-          "first" : "James",
-          "last" : "FashionablyLate",
-          "name" : "James FashionablyLate",
-          "email" : "james.fashionably@oswego.edu",
-          "imageUrl" : "http://...",
-          "type" : "STUDENT",
+      "role" : {
+          "current" : "STUDENT",
           "master" : "INSTRUCTOR"
       }
   }
