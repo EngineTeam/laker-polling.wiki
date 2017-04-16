@@ -16,6 +16,10 @@
 + [GET] - /api/course/attendance
 + [POST] - /api/course/attendance
 + [PUT] - /api/course/attendance
+
+##### Course - CSV
++ [GET] - /api/course/file/attendance
+
 ---
 
 ## Course
@@ -365,3 +369,31 @@ Updates a student's attended for a given attendance.
   }
 }
 ```
+---
+## Course - File
+---
+
+### [GET] - /api/course/file/attendance
+Returns a csv of all attendance for a course.
+
+#### Parameters
+| Parameter | default | Role Required | Description |
+|-----------|---------|---------------|-------------|
+| access_token | null | <b>Instructor</b>,<b>Student</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b>, <b>Student</b> | The id of the course. |
+
+#### Requests
+| access_token | course_id | result |
+|--------------|-----------|--------|
+| <b>✓</b> | <b>✓</b> | Returns a csv file containing the attendance data for a given course.|
+
+#### Example
+[GET] - http://{dns}/api/course/file/attendance?access_token=ffff&course_id=23232323
+
+#### Response
+CSV file of the format below.
+
+|   Name   | Email | 4/12/2017 | 4/13/2017 | 4/14/2017 |
+|----------|-------|-----------|-----------|-----------|
+| John Doe | johndoe@oswego.edu |  ✓ | ✓ | x |
+| Ty Ler | tyler@oswego.edu | ✓ | x | x
