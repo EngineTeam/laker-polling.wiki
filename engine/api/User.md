@@ -126,8 +126,7 @@ Returns role data for a user.
       "accessToken" : "fff",
       "role" : {
           "current" : "STUDENT",
-          "master" : "STUDENT",
-          "possible" : [
+          "available" : [
              "STUDENT"           
            ]
       }
@@ -164,8 +163,7 @@ Updates role data for a user.
       "accessToken" : "dddd",
       "role" : {
           "current" : "STUDENT",
-          "master" : "INSTRUCTOR",
-          "possible" : [
+          "available" : [
              "STUDENT",
              "INSTRUCTOR"
            ]
