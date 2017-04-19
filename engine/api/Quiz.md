@@ -125,9 +125,9 @@ Gets student's grades for the quiz
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Student</b>,<b>Instructor</b> | The access token of the user making the request.|
-| quiz_id | null | <b>Student</b>, <b>Instructor</b> | The id of the quiz.|
-| user_id | null | <b>Student</b>, <b>Instructor</b> | The id of the student.|
+| access_token | null | <b>Student,</b> <b>Instructor</b> | The access token of the user making the request.|
+| quiz_id | null | <b>Student,</b> <b>Instructor</b> | The id of the quiz.|
+| user_id | null | <b>Student,</b> <b>Instructor</b> | The id of the student.|
 
 
 #### Requests
