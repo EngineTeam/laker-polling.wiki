@@ -6,9 +6,6 @@
 + [POST]   - /api/course
 + [DELETE] - /api/course
 
-##### Course - Grades
-+ [GET]   - /api/course/grades
-
 ##### Course - Students
 + [GET]    - /api/course/student
 + [POST]   - /api/course/student
@@ -18,6 +15,9 @@
 + [GET] - /api/course/attendance
 + [POST] - /api/course/attendance
 + [PUT] - /api/course/attendance
+
+##### Course - Grades
++ [GET]   - /api/course/in-class/grades
 
 ##### Course - CSV
 + [GET] - /api/course/file/attendance
