@@ -14,7 +14,7 @@
 + [POST]    - /api/quiz/question
 + [PUT]   - /api/quiz/question/answer
 
-##### Grades
+##### File
 + [GET]   -/api/quiz/file/grades
 
 ---
