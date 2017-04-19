@@ -154,6 +154,14 @@ Gets student's grades for the quiz
         "name" : "Zack Brown",
         "email": "zb@oswego.com",
         "grade": "0.72"
+      },
+      {
+        "id" : 2,
+        "first": "John",
+        "last": "Smith",
+        "name" : "John Smith",
+        "email": "jsmith27@oswego.com",
+        "grade": "0.98"
       }
     ]
   }
