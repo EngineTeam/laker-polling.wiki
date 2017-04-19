@@ -5,6 +5,8 @@
 + [GET]   - /api/quiz
 + [POST]   - /api/quiz
 + [DELETE]  -/api/quiz
+
+##### Grades
 + [GET]   -/api/quiz/grades
 
 ##### Questions
@@ -117,6 +119,8 @@ Deletes a quiz
   "status": "success"
 }
 ```
+---
+## Question
 ---
 
 ### [GET] - /api/quiz/grades
