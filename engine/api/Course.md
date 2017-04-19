@@ -6,7 +6,7 @@
 + [POST]   - /api/course
 + [DELETE] - /api/course
 
-##### Grades
+##### Course - Grades
 + [GET]   - /api/course/grades
 
 ##### Course - Students
@@ -371,7 +371,8 @@ Updates a student's attended for a given attendance.
   }
 }
 ```
-## Grades
+---
+## Course - Grades
 ---
 
 ### [GET] - /api/course/grades
@@ -382,7 +383,7 @@ Gets student's grades for the course for a given date
 |-----------|---------|-------------|-------------|
 | access_token | null | <b>Instructor</b> | The access token of the user making the request.|
 | course_id | null | <b>Instructor</b> | The id of the course.|
-| date | null |  <b>Instructor</b> | The id of the student.|
+| date | null |  <b>Instructor</b> | The date to filter the grades by.|
 
 
 #### Requests
