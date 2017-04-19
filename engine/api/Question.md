@@ -43,6 +43,33 @@ Gets a list of all of the question IDs for the course.
 ```
 ---
 
+### [GET] - /api/question/active
+Gets the id of the active question of the course
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b> | The id of the course.|
+
+#### Requests
+| access_token | course_id | 
+|--------------|-----|
+|<b>✓</b> | <b>✓</b> |
+
+#### Example
+[GET] - http://{dns}/api/question/active?access_token=inst-1&course_id=1
+
+#### Response
+```json
+{
+  "status": "success",
+  "accessToken": "inst-1",
+  "id": 1
+}
+```
+---
+
 ### [GET] - /api/question/inactive
 Gets the IDs of all inactive questions of the course for a given date
 
@@ -67,32 +94,6 @@ Gets the IDs of all inactive questions of the course for a given date
   "status": "success",
   "accessToken": "inst-1",
   "ids": [1,2,3,4]
-}
-```
----
-### [GET] - /api/question/active
-Gets the id of the active question of the course
-
-#### Parameters
-| Parameter | Default |Role Required| Description |
-|-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
-| course_id | null | <b>Instructor</b> | The id of the course.|
-
-#### Requests
-| access_token | course_id | 
-|--------------|-----|
-|<b>✓</b> | <b>✓</b> |
-
-#### Example
-[GET] - http://{dns}/api/question/active?access_token=inst-1&course_id=1
-
-#### Response
-```json
-{
-  "status": "success",
-  "accessToken": "inst-1",
-  "id": 1
 }
 ```
 ---
