@@ -286,3 +286,32 @@ Adds a question to a quiz
   "access_token": "aa"
 }
 ```
+
+---
+## Quiz - File
+---
+
+### [GET] - /api/quiz/file/grades
+Returns a csv file containing the grades for all quizzes in the course
+
+#### Parameters
+| Parameter | default | Role Required | Description |
+|-----------|---------|---------------|-------------|
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b> | The id of the course. |
+
+#### Requests
+| access_token | course_id | result |
+|--------------|-----------|--------|
+| <b>✓</b> | <b>✓</b> | Returns a csv file containing the grades for all quizzes in the course.|
+
+#### Example
+[GET] - http://{dns}/api/quiz/file/grades?access_token=ffff
+
+#### Response
+CSV file of the format below.
+
+|   Name   | Email | Quiz 1 | Quiz 2 | Final Quiz |
+|----------|-------|-----------|-----------|-----------|
+| John Doe | johndoe@oswego.edu |  0.98 | 0.75 | 0.00 |
+| Ty Ler | tyler@oswego.edu | 0.55 | 0.69 | 1.00 |
