@@ -120,7 +120,7 @@ Deletes a quiz
 }
 ```
 ---
-## Question
+## Grades
 ---
 
 ### [GET] - /api/quiz/grades
