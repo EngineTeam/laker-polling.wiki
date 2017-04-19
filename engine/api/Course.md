@@ -376,7 +376,7 @@ Updates a student's attended for a given attendance.
 ---
 
 ### [GET] - /api/course/grades
-Gets student's grades for the course for a given date
+Gets student's in-class poll grades for the course for a given date
 
 #### Parameters
 | Parameter | Default |Role Required| Description |
