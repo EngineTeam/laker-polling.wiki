@@ -6,6 +6,8 @@
 + [POST]   - /api/course
 + [DELETE] - /api/course
 
+##### Grades
++ [GET]   - /api/course/grades
 
 ##### Course - Students
 + [GET]    - /api/course/student
@@ -369,6 +371,57 @@ Updates a student's attended for a given attendance.
   }
 }
 ```
+## Grades
+---
+
+### [GET] - /api/course/grades
+Gets student's grades for the course for a given date
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b> | The id of the course.|
+| date | null |  <b>Instructor</b> | The id of the student.|
+
+
+#### Requests
+| access_token | quiz_id | user_id |
+|--------------|-----|-----|
+|<b>✓</b> | <b>✓</b> | <b>✓</b> |
+
+#### Example
+[GET] - http://{dns}/api/course/grades?access_token=inst-1&course_id=1&date=01/01/2017
+
+#### Response
+```json
+{
+  "status": "success",
+  "data": {
+    "accessToken": "inst-1",
+    "quizId": 1,
+    "grades": [ 
+      {
+        "id" : 1,
+        "first": "Zack",
+        "last": "Brown",
+        "name" : "Zack Brown",
+        "email": "zb@oswego.com",
+        "grade": "0.72"
+      },
+      {
+        "id" : 2,
+        "first": "John",
+        "last": "Smith",
+        "name" : "John Smith",
+        "email": "jsmith27@oswego.com",
+        "grade": "0.98"
+      }
+    ]
+  }
+}
+```
+
 ---
 ## Course - File
 ---
