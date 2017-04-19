@@ -5,6 +5,7 @@
 + [GET]   - /api/quiz
 + [POST]   - /api/quiz
 + [DELETE]  -/api/quiz
++ [GET]   -/api/quiz/results
 
 ##### Questions
 + [GET]   - /api/quiz/question
@@ -114,6 +115,48 @@ Deletes a quiz
 ```json
 {
   "status": "success"
+}
+```
+---
+
+### [GET] - /api/quiz/grades
+Gets student's grades for the quiz
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Student</b>,<b>Instructor</b> | The access token of the user making the request.|
+| quiz_id | null | <b>Student</b>,<b>Instructor</b> | The id of the quiz.|
+| user_id | null | <b>Student</b>,<b>Instructor</b> | The id of the student.|
+
+
+#### Requests
+| access_token | quiz_id | user_id | result |
+|--------------|-----|-----|-----|
+|<b>✓</b> | <b>✓</b> | <b>x</b> | Must be an Instructor. Returns the quiz grades for all students in the course. |
+|<b>✓</b> | <b>✓</b> | <b>✓</b> | Must be an Instructor or the student with the given user id. Returns the quiz grade for the specific student.| 
+
+#### Example
+[GET] - http://{dns}/api/quiz/grades?access_token=inst-1&quiz_id=1
+
+#### Response
+```json
+{
+  "status": "success",
+  "data": {
+    "accessToken": "inst-1",
+    "quizId": 1,
+    "grades": [ 
+      {
+        "id" : 1,
+        "first": "Zack",
+        "last": "Brown",
+        "name" : "Zack Brown",
+        "email": "zb@oswego.com",
+        "grade": "0.72"
+      }
+    ]
+  }
 }
 ```
 
