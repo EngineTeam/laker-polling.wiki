@@ -5,7 +5,7 @@
 + [GET]   - /api/quiz
 + [POST]   - /api/quiz
 + [DELETE]  -/api/quiz
-+ [GET]   -/api/quiz/results
++ [GET]   -/api/quiz/grades
 
 ##### Questions
 + [GET]   - /api/quiz/question
