@@ -180,19 +180,20 @@ Gets student's grades for the quiz
 ---
 
 ### [GET] - /api/quiz/question
-Gets a list of the question IDs that belong to a quiz
+Gets a question data for a quiz
 
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
-| quiz_id | null | <b>Instructor</b> | The id of the quiz.|
+| access_token | null | <b>Student,</b> <b>Instructor</b> | The access token of the user making the request.|
+| quiz_id | null | <b>Student,</b> <b>Instructor</b> | The id of the quiz.|
+| question_id | null |  <b>Student,</b> <b>Instructor</b> | The id of the question.|
 
 #### Requests
 | access_token | quiz_id | question_id | result |
 |--------------|-----|-----|----|
 |<b>✓</b> | <b>✓</b> | <b>x</b> | Returns a list of all of the question ids in the quiz. |
-|<b>✓</b> | <b>✓</b> | <b>✓</b> | Returns the question with the given id in the quiz. |
+|<b>✓</b> | <b>✓</b> | <b>✓</b> | If the quiz is open or the requesting user is the instructor of the course returns the question with the given id in the quiz. Otherwise returns a 401 Unauthorized error. |
 
 #### Get Question IDs Example
 [GET] - http://{dns}/api/quiz/question?access_token=inst-1&quiz_id=1
