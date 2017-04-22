@@ -4,7 +4,6 @@
 ##### Question
 + [GET]   - /api/question
 + [GET]   - /api/question/active
-+ [GET]   - /api/question/inactive
 + [POST]    - /api/question
 + [PUT]   - /api/question
 
@@ -66,34 +65,6 @@ Gets the id of the active question of the course
   "status": "success",
   "accessToken": "inst-1",
   "id": 1
-}
-```
----
-
-### [GET] - /api/question/inactive
-Gets the IDs of all inactive questions of the course for a given date
-
-#### Parameters
-| Parameter | Default |Role Required| Description |
-|-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
-| course_id | null | <b>Instructor</b> | The id of the course.|
-| date | null | <b>Instructor</b> | The date to filter the quizzes by. |
-
-#### Requests
-| access_token | course_id | date |
-|--------------|-----|-----|
-|<b>✓</b> | <b>✓</b> | <b>✓</b> |
-
-#### Example
-[GET] - http://{dns}/api/question/inactive?access_token=inst-1&course_id=1&date=1/20/17
-
-#### Response
-```json
-{
-  "status": "success",
-  "accessToken": "inst-1",
-  "ids": [1,2,3,4]
 }
 ```
 ---
