@@ -144,16 +144,16 @@ Updates role data for a user.
 | access_token | null | <b>Instructor</b>, <b>Student</b> | The access token of the user making the request. |
 | current | null | <b>Instructor</b>, <b>Student</b> | The update value for the currently set role. |
 | master | null | <b>Instructor</b> | The update value for the user's master role. |
-| user_id | null | <b>Instructor</b> | The id of the user whose role is to be updated. |
+| email | null | <b>Instructor</b> | The email of the user whose role is to be updated. |
 
 #### Requests
-| access_token | current | master | user_id | result |
+| access_token | current | master | email | result |
 |--------------|---------|--------|---------|--------|
 | <b>✓</b> | <b>✓</b> | <b>x</b> | <b>x</b> | Updates the current role for the user identified by the <i>access_token</i>. Request will be rejected if <i>master</i> role for user isn't higher than current. |
 | <b>✓</b> | <b>x</b> | <b>✓</b> | <b>✓</b> | Updates the master role for a user. The user identified <i>access_token</i> must have an elevated role. |
 
 #### Example
-[PUT] - http://{dns}/api/user/role?access_token=fff&user_id=111&master=INSTRUCTOR
+[PUT] - http://{dns}/api/user/role?access_token=fff&email=johndoe@oswego.edu&master=INSTRUCTOR
 
 #### Response
 ```json
