@@ -194,7 +194,7 @@ Gets the number of responses for each option of the question
   "results": [
       {
         "answers": [9,0,0,1],
-        "correct": [1],
+        "correct": [0],
         "percentCorrect": 0.90
       }
    ]
