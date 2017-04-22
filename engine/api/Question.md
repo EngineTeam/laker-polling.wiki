@@ -165,7 +165,6 @@ Gets the number of responses for each option of the question
   "status": "success",
   "access_token": "aa",
   "courseId": 1,
-  "date": 1/01/2017,
   "results": [
       {
         "answers": [9,0,0,1],
