@@ -7,7 +7,11 @@
 + [DELETE]  -/api/quiz
 
 ##### Grades
-+ [GET]   -/api/quiz/grades
++ [GET]   - /api/quiz/grades
+
+##### Submissions
++ [GET]   - /api/quiz/submission
++ [POST]  - /api/quiz/submission
 
 ##### Questions
 + [GET]   - /api/quiz/question
@@ -171,6 +175,75 @@ Gets student's grades for the quiz
         "grade": "0.98"
       }
     ]
+  }
+}
+```
+
+---
+## Submission
+---
+
+### [GET] - /api/quiz/submission
+Gets a quiz submission for a student
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Student</b> | The access token of the user making the request.|
+| quiz_id | null | <b>Student</b> | The id of the quiz.|
+
+#### Requests
+| access_token | quiz_id |
+|--------------|-----|
+|<b>✓</b> | <b>✓</b> |
+
+#### Example
+[GET] - http://{dns}/api/quiz/submission?access_token=stud-1&quiz_id=1
+
+#### Response
+```json
+{
+  "status": "success",
+  "data": {
+    "accessToken": "stud-1",
+    "submission": {
+      "timestamp": "2017-04-22T04:23:20Z",
+      "quizID": 2,
+      "studentEmail": "johndoe@oswego.edu"
+    }
+  }
+}
+```
+---
+
+### [POST] - /api/quiz/submission
+Creates a quiz submission for the given quiz
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| quiz_id | null | <b>Instructor</b> | The id of the quiz.|
+
+#### Requests
+| access_token | quiz_id |
+|--------------|-----|
+| <b>✓</b> | <b>✓</b> |
+
+#### Example
+[POST] - http://{dns}/api/quiz/submission?access_token=stud-1&quiz_id=1
+
+#### Response
+```json
+{
+  "status": "success",
+  "data": {
+    "accessToken": "stud-1",
+    "submission": {
+      "timestamp": "2017-04-22T04:23:20Z",
+      "quizID": 2,
+      "studentEmail": "johndoe@oswego.edu"
+    }
   }
 }
 ```
