@@ -163,16 +163,19 @@ Gets the number of responses for each option of the question
 |-----------|---------|-------------|-------------|
 | access_token | null | <b>Instructor</b> | The access token of the user making the request.|
 | question_id | null | <b>Instructor</b> | The id of the question.|
+| date | null | <b>Instructor</b> | The date to filter the results by|
 
 #### Requests
-| access_token | question_id |
-|--------------|-----|
-|<b>✓</b> | <b>✓</b> |
+| access_token | question_id | date | result|
+|--------------|-----|----|------|
+|<b>✓</b> | <b>✓</b> | <b>x</b> | Gets the results for the given question ID. |
+|<b>✓</b> | <b>x</b> | <b>✓</b> | Gets the results for all questions on the given date. |
+
 
 #### Example
 [GET] - http://{dns}/api/question/answer?access_token=aa&question_id=1
 
-#### Response
+#### Get Single Question Response
 ```json
 {
   "status": "success",
@@ -181,6 +184,23 @@ Gets the number of responses for each option of the question
   "answers": [5,2,3,1]
 }
 ```
+
+#### Get Questions by Date Response
+```json
+{
+  "status": "success",
+  "access_token": "aa",
+  "id": 1,
+  "results": [
+      {
+        "answers": [9,0,0,1],
+        "correct": [1],
+        "percentCorrect": 90%
+      }
+   ]
+}
+```
+
 ---
 
 ### [PUT] - /api/question/answer
