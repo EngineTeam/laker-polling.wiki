@@ -383,7 +383,7 @@ Returns a csv file containing the grades for all quizzes in the course
 | <b>✓</b> | <b>✓</b> | Returns a csv file containing the grades for all quizzes in the course.|
 
 #### Example
-[GET] - http://{dns}/api/quiz/file/grades?access_token=ffff
+[GET] - http://{dns}/api/quiz/file/grades?access_token=ffff&course_id=3333
 
 #### Response
 CSV file of the format below.
