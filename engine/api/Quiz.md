@@ -388,7 +388,7 @@ Returns a csv file containing the grades for all quizzes in the course
 #### Response
 CSV file of the format below.
 
-|   Name   | Email | Quiz 1 | Quiz 2 | Final Quiz |
+|   Name   | Email | Quiz 1 | Quiz 2 | Average |
 |----------|-------|-----------|-----------|-----------|
-| John Doe | johndoe@oswego.edu |  0.98 | 0.75 | 0.00 |
-| Ty Ler | tyler@oswego.edu | 0.55 | 0.69 | 1.00 |
+| John Doe | johndoe@oswego.edu |  0.98 | 0.75 | 0.87 |
+| Ty Ler | tyler@oswego.edu | 0.55 | 0.69 | 0.62 |
