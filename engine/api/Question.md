@@ -11,6 +11,8 @@
 + [GET]    - /api/question/answer
 + [PUT]   - /api/question/answer
 
+##### Results
++ [GET]    - /api/question/result
 ---
 
 ## Question
@@ -135,16 +137,13 @@ Gets the number of responses for each option of the question
 | access_token | null | <b>Instructor</b> | The access token of the user making the request.|
 | question_id | null | <b>Instructor</b> | The id of the question.|
 | course_id | null | <b>Instructor</b> | The id of the course to filter the results by.|
-| date | null | <b>Instructor</b> | The date to filter the results by|
 
 #### Requests
-| access_token | question_id | date | course_id | result |
-|--------------|-----|----|------|-----|
-|<b>✓</b> | <b>✓</b> | <b>x</b> | <b>x</b> | Gets the results for the given question ID. |
-|<b>✓</b> | <b>x</b> | <b>✓</b> | <b>✓</b> | Gets the results for all questions on the given date for the course. |
+| access_token | question_id |course_id | result |
+|--------------|-----|----|------|
+|<b>✓</b> | <b>✓</b> | <b>x</b> | Gets the results for the given question ID. |
 
-
-#### Get Question by ID Example
+#### Example
 [GET] - http://{dns}/api/question/answer?access_token=aa&question_id=1
 
 #### Response
@@ -156,25 +155,6 @@ Gets the number of responses for each option of the question
   "answers": [5,2,3,1]
 }
 ```
-#### Get Questions by Date Example
-[GET] - http://{dns}/api/question/answer?access_token=aa&course_id=1&date=1/01/2017
-
-#### Response
-```json
-{
-  "status": "success",
-  "access_token": "aa",
-  "courseId": 1,
-  "results": [
-      {
-        "answers": [9,0,0,1],
-        "correct": [0],
-        "percentCorrect": 0.90
-      }
-   ]
-}
-```
-
 ---
 
 ### [PUT] - /api/question/answer
@@ -199,5 +179,44 @@ Gets the number of responses for each option of the question
 {
   "status": "success",
   "access_token": "aa"
+}
+```
+
+## Result
+---
+
+### [GET] - /api/question/result
+Get all question results for the specified course and date
+
+#### Parameters
+| Parameter | Default |Role Required| Description |
+|-----------|---------|-------------|-------------|
+| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
+| course_id | null | <b>Instructor</b> | The id of the course to filter the results by.|
+| date | null | <b>Instructor</b> | The date to filter the results by|
+
+#### Requests
+| access_token | date | course_id | result |
+|--------------|----|------|-----|
+|<b>✓</b> | <b>✓</b> | <b>✓</b> | Gets the results for all questions on the given date for the course. |
+
+#### Example
+[GET] - http://{dns}/api/question/result?access_token=inst-1&course_id=1&date=1/01/2017
+
+#### Response
+```json
+{
+  "status": "success",
+  "data": 
+  {
+     "access_token": "inst-1",
+     "results": [
+       {
+         "answers": [9,0,0,1],
+         "correct": "A,B",
+         "percentCorrect": 0.90
+       } 
+     ]
+   }
 }
 ```
