@@ -152,6 +152,7 @@ Gets the number of responses for each option of the question
   "status": "success",
   "access_token": "aa",
   "id": 1,
+  "correct": [true,false,false,false],
   "answers": [5,2,3,1]
 }
 ```
