@@ -74,8 +74,8 @@ Creates a quiz.
 | access_token | null | <b>Instructor</b> | The access token of the user making the request.|
 | course_id | null | <b>Instructor</b>| The id of the course to add the quiz to.|
 | name | null | <b>Instructor</b> | The name of the quiz.|
-| start_timestamp | null | <b>Instructor</b>| A timestamp in UNIX time indicating when the quiz will open.|
-| end_timestamp | null | <b>Instructor</b>| A timestamp in UNIX time indicating when the quiz will close.|
+| start_timestamp | null | <b>Instructor</b>| A timestamp formatted as UNIX time in milliseconds indicating when the quiz will open.|
+| end_timestamp | null | <b>Instructor</b>| A timestamp formatted as UNIX time in milliseconds indicating when the quiz will close.|
 
 #### Requests
 | access_token | course_id | name | start_timestamp | end_timestamp |
