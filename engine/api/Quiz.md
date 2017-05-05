@@ -312,11 +312,11 @@ Adds a question to a quiz
 #### Parameters
 | Parameter | Default |Role Required| Description |
 |-----------|---------|-------------|-------------|
-| access_token | null | <b>Instructor</b> | The access token of the user making the request.|
-| quiz_id | null | <b>Instructor</b> | The id of the quiz.|
-| text | null | <b>Instructor</b> | The text of the question.|
-| choices | null | <b>Instructor</b> | A comma-separated list containing the text of the answer options |
-| answers | null | <b>Instructor</b> | A comma-separated list of Boolean values representing whether each option in the question is a correct choice or not. |
+| access_token | null | <b>Student</b> | The access token of the user making the request.|
+| quiz_id | null | <b>Student</b> | The id of the quiz.|
+| text | null | <b>Student</b> | The text of the question.|
+| choices | null | <b>Student</b> | A comma-separated list containing the text of the answer options |
+| answers | null | <b>Student</b> | A comma-separated list of Boolean values representing whether each option in the question is a correct choice or not. |
 
 #### Requests
 | access_token | quiz_id | text | choices | answers |
