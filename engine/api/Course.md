@@ -77,11 +77,6 @@ Creates a course.
 | crn | null | <b>Instructor</b> | CRN of course to create 
 | name | null | <b>Instructor</b> | The name of the course to create.|
 
-#### Requests
-| access_token | crn | name | user_id | result |
-|--------------|-----|------|---------|--------|
-|<b>✓</b> | <b>✓</b> | <b>✓</b> | <b>x</b> | Request by an instructor. Creates a course with the given data. Requesting user must be an <b>Instructor</b>. |
-
 #### Example
 [POST] - http://{dns}/api/course?access_token=jddddd&name=CSC480&crn=1337
 
